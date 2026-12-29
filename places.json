@@ -1,0 +1,8324 @@
+[
+{
+"id": "chicago",
+"name": "Bar Chicago",
+"type": "bar",
+"area": "Κυψέλη",
+"addr": "Κασταλίας 13",
+"price": 14,
+"priceKnown": false,
+"dur": 90,
+"moods": [
+"social",
+"romantic"
+],
+"who": [
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 3,
+"desc": "Μπαρ-μπιστρό με νεοϋορκέζικα κοκτέιλ",
+"tip": "Κοκτέιλ από την Αλίσια Γιανικόφσκα, σε μεσοπολεμικό νεοκλασικό.",
+"src": "Αθηνόραμα, 26/12/2026",
+"url": "https://www.athinorama.gr/restaurants/3083121/mpar-kai-estiatoria-tis-athinas-pou-molis-anoixan-dekembrios-2026/",
+"hours": [
+19,
+26.5
+],
+"hoursKnown": false,
+"phone": "210 8835231"
+},
+{
+"id": "manneken",
+"name": "Manneken",
+"type": "allday",
+"area": "Παγκράτι",
+"addr": "Αρχελάου 7",
+"price": 14,
+"priceKnown": false,
+"dur": 75,
+"moods": [
+"chill",
+"social",
+"food"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": true,
+"buzz": 3,
+"desc": "Καφές, brunch, comfort φαγητό και βινύλια",
+"tip": "Brunch ως τις 14:00. Μετά, γιουβέτσι με μάγουλα ή κεμπάπ με καπνιστό γιαούρτι. Κυριακή από τις 18:00 παίζει ελληνικά.",
+"src": "Αθηνόραμα, 26/12/2026",
+"url": "https://www.athinorama.gr/restaurants/3083121/mpar-kai-estiatoria-tis-athinas-pou-molis-anoixan-dekembrios-2026/",
+"hours": [
+9.5,
+24.5
+],
+"hoursKnown": false,
+"phone": "210 7230832"
+},
+{
+"id": "babette",
+"name": "Babette",
+"type": "food",
+"area": "Σύνταγμα",
+"addr": "Βουλής 31-33",
+"price": 35,
+"priceKnown": false,
+"dur": 90,
+"moods": [
+"food",
+"romantic"
+],
+"who": [
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 3,
+"desc": "Εστιατόριο με ένα θέμα: entrecôte, πατάτες, κρασί",
+"tip": "Η ιδέα είναι μία: entrecôte, πατάτες, κρασί.",
+"src": "Αθηνόραμα, 26/12/2026",
+"url": "https://www.athinorama.gr/restaurants/3083121/mpar-kai-estiatoria-tis-athinas-pou-molis-anoixan-dekembrios-2026/",
+"hours": [
+13,
+24
+],
+"hoursKnown": false,
+"phone": "6972 584702"
+},
+{
+"id": "vouno",
+"name": "Vouno",
+"type": "food",
+"area": "Ψυχικό",
+"addr": "Αγγέλου Σικελιανού 8",
+"price": 35,
+"priceKnown": false,
+"dur": 100,
+"moods": [
+"food",
+"romantic"
+],
+"who": [
+"couple",
+"friends",
+"family"
+],
+"indoor": true,
+"buzz": 3,
+"desc": "Ελληνική κουζίνα του βουνού, υλικά από Ήπειρο και Μακεδονία",
+"tip": "Ρώτα τι είναι εποχής, γιατί εκεί βασίζεται η κουζίνα.",
+"src": "Αθηνόραμα, 26/12/2026",
+"url": "https://www.athinorama.gr/restaurants/3083121/mpar-kai-estiatoria-tis-athinas-pou-molis-anoixan-dekembrios-2026/",
+"hours": [
+13,
+24
+],
+"hoursKnown": false,
+"phone": "210 6729114"
+},
+{
+"id": "zarco",
+"name": "Zarco",
+"type": "food",
+"area": "Κηφισιά",
+"addr": "Δεληγιάννη 60",
+"price": 45,
+"priceKnown": false,
+"dur": 110,
+"moods": [
+"food",
+"social",
+"romantic"
+],
+"who": [
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 3,
+"desc": "Λατινοαμερικάνικη κουζίνα με ιαπωνικές επιρροές",
+"tip": "Κάτσε στην κεντρική μπάρα. Έχει και κοκτέιλ χωρίς αλκοόλ.",
+"src": "Αθηνόραμα, 26/12/2026",
+"url": "https://www.athinorama.gr/restaurants/3083121/mpar-kai-estiatoria-tis-athinas-pou-molis-anoixan-dekembrios-2026/",
+"hours": [
+13,
+24
+],
+"hoursKnown": false,
+"phone": "6986 562742"
+},
+{
+"id": "asemi",
+"name": "Asemi",
+"type": "food",
+"area": "Εξάρχεια",
+"addr": "Ασκληπιού 22",
+"price": 30,
+"priceKnown": false,
+"dur": 100,
+"moods": [
+"food",
+"social"
+],
+"who": [
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 3,
+"desc": "Δημιουργική κουζίνα σε μεγάλα κοινά τραπέζια",
+"tip": "Κανταΐφι με γραβιέρα Κρήτης και σάλτσα λάιμ-μάνγκο. Τα πιάτα μπαίνουν στη μέση.",
+"src": "Αθηνόραμα, 16/12/2026",
+"url": "https://www.athinorama.gr/restaurants/3082762/3082762-nea-estiatoria-kai-nea-mpar-stin-athina-2026/",
+"hours": [
+13,
+24
+],
+"hoursKnown": false
+},
+{
+"id": "mazik",
+"name": "Μαζίκ Σίτυ",
+"type": "bar",
+"area": "Ομόνοια",
+"addr": "Αιόλου 102",
+"price": 18,
+"priceKnown": false,
+"dur": 100,
+"moods": [
+"social",
+"adventure"
+],
+"who": [
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 3,
+"desc": "Υπόγειο dining bar με ρετρό διάθεση και DJ",
+"tip": "Κατέβα στο υπόγειο της στοάς: παλιές ταμπέλες, κόκκινα φώτα, ζιγκ ζαγκ τραπέζι.",
+"src": "Αθηνόραμα, 16/12/2026",
+"url": "https://www.athinorama.gr/restaurants/3082762/3082762-nea-estiatoria-kai-nea-mpar-stin-athina-2026/",
+"hours": [
+19,
+26.5
+],
+"hoursKnown": false
+},
+{
+"id": "qhifi",
+"name": "Q HiFi Bar",
+"type": "bar",
+"area": "Μοναστηράκι",
+"addr": "Αγίου Μάρκου 16",
+"price": 13,
+"priceKnown": false,
+"dur": 90,
+"moods": [
+"social",
+"culture"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 3,
+"desc": "Listening bar με disco και R&B",
+"tip": "Κοκτέιλ με ονόματα γνωστών κομματιών. Πήγαινε για να ακούσεις, όχι μόνο να πιεις.",
+"src": "Αθηνόραμα, 16/12/2026",
+"url": "https://www.athinorama.gr/restaurants/3082762/3082762-nea-estiatoria-kai-nea-mpar-stin-athina-2026/",
+"hours": [
+12,
+26
+],
+"hoursKnown": false
+},
+{
+"id": "gouva",
+"name": "Γούβα",
+"type": "food",
+"area": "Παγκράτι",
+"addr": "Τιμοκλέους 8",
+"price": 18,
+"priceKnown": false,
+"dur": 90,
+"moods": [
+"food",
+"chill",
+"social"
+],
+"who": [
+"couple",
+"friends",
+"family"
+],
+"indoor": true,
+"buzz": 3,
+"desc": "Καφενείο-ουζερί με σχάρα, μεζέδες και τσίπουρο",
+"tip": "Μεζέδες στη σχάρα και εμφιαλωμένο τσίπουρο. Δεν κρατά τραπέζια, οπότε πήγαινε νωρίς.",
+"src": "Αθηνόραμα, 16/12/2026",
+"url": "https://www.athinorama.gr/restaurants/3082762/3082762-nea-estiatoria-kai-nea-mpar-stin-athina-2026/",
+"hours": [
+12.5,
+24
+],
+"hoursKnown": false
+},
+{
+"id": "thymios",
+"name": "Θύμιος",
+"type": "food",
+"area": "Παγκράτι",
+"addr": "Πλατεία Βαρνάβα 11",
+"price": 10,
+"priceKnown": false,
+"dur": 45,
+"moods": [
+"food",
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": true,
+"buzz": 2,
+"desc": "Παραδοσιακό σουβλάκι στην πλατεία Βαρνάβα",
+"tip": "Χοιρινό ή κοτόπουλο τυλιχτό και φρέσκιες πατάτες.",
+"src": "Αθηνόραμα, 16/12/2026",
+"url": "https://www.athinorama.gr/restaurants/3082762/3082762-nea-estiatoria-kai-nea-mpar-stin-athina-2026/",
+"hours": [
+12.5,
+24
+],
+"hoursKnown": false
+},
+{
+"id": "kontouar",
+"name": "Κοντουάρ",
+"type": "food",
+"area": "Παγκράτι",
+"addr": "Πλατεία Αμβροσίου Πλυτά 3",
+"price": 25,
+"priceKnown": false,
+"dur": 80,
+"moods": [
+"food",
+"adventure"
+],
+"who": [
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 3,
+"desc": "Κρεοπωλείο-μπακάλικο που το βράδυ μαγειρεύει",
+"tip": "Τη μέρα ψωνίζεις, το βράδυ ανοίγει η μικρή κουζίνα.",
+"src": "Αθηνόραμα, 16/12/2026",
+"url": "https://www.athinorama.gr/restaurants/3082762/3082762-nea-estiatoria-kai-nea-mpar-stin-athina-2026/",
+"hours": [
+19,
+24
+],
+"hoursKnown": false
+},
+{
+"id": "olympion",
+"name": "Ολύμπιον",
+"type": "allday",
+"area": "Πειραιάς",
+"addr": "Σωτήρος Διός 39",
+"price": 12,
+"priceKnown": false,
+"dur": 75,
+"moods": [
+"chill",
+"social",
+"food"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": true,
+"buzz": 3,
+"desc": "All-day με φούρνο, spritz και μικρά πιάτα",
+"tip": "Φοκάτσια, παραλλαγές spritz και βερμούτ στον πεζόδρομο.",
+"src": "Αθηνόραμα, 16/12/2026",
+"url": "https://www.athinorama.gr/restaurants/3082762/3082762-nea-estiatoria-kai-nea-mpar-stin-athina-2026/",
+"hours": [
+9.5,
+24.5
+],
+"hoursKnown": false
+},
+{
+"id": "rasom",
+"name": "Rasom",
+"type": "food",
+"area": "Χαλάνδρι",
+"addr": "Αγίου Γεωργίου 17",
+"price": 28,
+"priceKnown": false,
+"dur": 90,
+"moods": [
+"food",
+"adventure"
+],
+"who": [
+"couple",
+"friends",
+"family"
+],
+"indoor": true,
+"buzz": 2,
+"desc": "Σύγχρονη ινδική κουζίνα με tandoor",
+"tip": "Κάτι από το tandoor, biryani και φρέσκο ινδικό ψωμί.",
+"src": "Αθηνόραμα, 16/12/2026",
+"url": "https://www.athinorama.gr/restaurants/3082762/3082762-nea-estiatoria-kai-nea-mpar-stin-athina-2026/",
+"hours": [
+13,
+24
+],
+"hoursKnown": false
+},
+{
+"id": "votani",
+"name": "Βοτάνι",
+"type": "food",
+"area": "Βοτανικός",
+"addr": "Κορυτσάς 31",
+"price": 24,
+"priceKnown": false,
+"dur": 90,
+"moods": [
+"food",
+"social"
+],
+"who": [
+"couple",
+"friends",
+"family"
+],
+"indoor": true,
+"buzz": 2,
+"desc": "Σύγχρονο μεζεδοπωλείο με προσεγμένα πιάτα",
+"tip": "Σαλάτα σπανακόπιτα, κροκέτες μουσακά και ραβανί για το τέλος.",
+"src": "Αθηνόραμα, 16/12/2026",
+"url": "https://www.athinorama.gr/restaurants/3082762/3082762-nea-estiatoria-kai-nea-mpar-stin-athina-2026/",
+"hours": [
+13,
+24
+],
+"hoursKnown": false
+},
+{
+"id": "argi",
+"name": "Argi",
+"type": "allday",
+"area": "Παγκράτι",
+"addr": "Ευφράνορος 22-24",
+"price": 12,
+"priceKnown": false,
+"dur": 75,
+"moods": [
+"chill",
+"romantic",
+"food"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 3,
+"desc": "Καφές και φοκάτσια το πρωί, κρασί το βράδυ",
+"tip": "Φοκάτσια με stracciatella και μορταδέλα, λαβράκι crudo.",
+"src": "Αθηνόραμα, 16/12/2026",
+"url": "https://www.athinorama.gr/restaurants/3082762/3082762-nea-estiatoria-kai-nea-mpar-stin-athina-2026/",
+"hours": [
+9.5,
+24.5
+],
+"hoursKnown": false
+},
+{
+"id": "pyra",
+"name": "Pyra",
+"type": "food",
+"area": "Χαλάνδρι",
+"addr": "Λεωφ. Κηφισίας 226",
+"price": 28,
+"priceKnown": false,
+"dur": 100,
+"moods": [
+"food",
+"social"
+],
+"who": [
+"couple",
+"friends",
+"family"
+],
+"indoor": true,
+"buzz": 2,
+"desc": "Σύγχρονη ταβέρνα στη φωτιά και στην κατσαρόλα",
+"tip": "Μαγειρευτά κατσαρόλας σε μεγάλες μερίδες, καλά για μοίρασμα.",
+"src": "Αθηνόραμα, 16/12/2026",
+"url": "https://www.athinorama.gr/restaurants/3082762/3082762-nea-estiatoria-kai-nea-mpar-stin-athina-2026/",
+"hours": [
+13,
+24
+],
+"hoursKnown": false
+},
+{
+"id": "voskos",
+"name": "Βοσκός",
+"type": "food",
+"area": "Περιστέρι",
+"addr": "Σοφοκλή Βενιζέλου 28",
+"price": 11,
+"priceKnown": false,
+"dur": 45,
+"moods": [
+"food",
+"chill"
+],
+"who": [
+"solo",
+"friends",
+"family"
+],
+"indoor": true,
+"buzz": 2,
+"desc": "Ψησταριά με σουβλάκι τυλιγμένο σε ψωμί",
+"tip": "Φραντζόλα με κοντοσούβλι, γιαούρτι και πιπεριά Φλωρίνης.",
+"src": "Αθηνόραμα, 16/12/2026",
+"url": "https://www.athinorama.gr/restaurants/3082762/3082762-nea-estiatoria-kai-nea-mpar-stin-athina-2026/",
+"hours": [
+12.5,
+24
+],
+"hoursKnown": false
+},
+{
+"id": "megali",
+"name": "Μεγάλη Μελανθίου",
+"type": "bar",
+"area": "Ψυρρή",
+"addr": "Μελανθίου 8",
+"price": 14,
+"priceKnown": true,
+"dur": 90,
+"moods": [
+"social",
+"romantic"
+],
+"who": [
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 3,
+"desc": "Φωτισμένη μαρμάρινη μπάρα, κοκτέιλ, προσεγμένος ήχος",
+"tip": "Spicy Margarita ή Clover Club. Τα κλασικά βγαίνουν και σε μικρή δόση στα 8€.",
+"src": "in2life, Δεκ. 2026",
+"url": "https://www.in2life.gr/article/2018371/ta-mpar-toy-fetinoy-heimona",
+"hours": [
+19,
+26.5
+],
+"hoursKnown": false
+},
+{
+"id": "diethnes",
+"name": "Διεθνές",
+"type": "bar",
+"area": "Πλατεία Αμερικής",
+"addr": "Λευκωσίας 5",
+"price": 7,
+"priceKnown": true,
+"dur": 90,
+"moods": [
+"chill",
+"social",
+"culture"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 3,
+"desc": "Μπαρ παλιάς σχολής με βινύλια και ελληνικό κρασί",
+"tip": "Κλασικά κοκτέιλ ή ελληνικό κρασί. Παίζει funk, soul, jazz και Afrobeat από δίσκους.",
+"src": "in2life, Δεκ. 2026",
+"url": "https://www.in2life.gr/article/2018371/ta-mpar-toy-fetinoy-heimona",
+"hours": [
+19,
+26.5
+],
+"hoursKnown": false,
+"phone": "211 4115251"
+},
+{
+"id": "pony",
+"name": "Pony Club",
+"type": "bar",
+"area": "Ιλίσια",
+"addr": "Βασιλέως Αλεξάνδρου 5-7",
+"price": 8,
+"priceKnown": true,
+"dur": 90,
+"moods": [
+"social",
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 3,
+"desc": "Indie-rock, ελληνικό κρασί και πιάτα για τη μέση",
+"tip": "Pony Spritz με sherry και ροδάκινο, και μικρά πιάτα για τη μέση.",
+"src": "in2life, Δεκ. 2026",
+"url": "https://www.in2life.gr/article/2018371/ta-mpar-toy-fetinoy-heimona",
+"hours": [
+19,
+26.5
+],
+"hoursKnown": false,
+"phone": "210 7233071"
+},
+{
+"id": "dos",
+"name": "Dos Agaves",
+"type": "food",
+"area": "Παγκράτι",
+"addr": "Εμπεδοκλέους 9",
+"price": 24,
+"priceKnown": false,
+"dur": 90,
+"moods": [
+"social",
+"food",
+"adventure"
+],
+"who": [
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 3,
+"desc": "Τεκίλα, μεσκάλ και τάκος (12-15€)",
+"tip": "Mole Martini και τάκο με χοιρινό confit (13€).",
+"src": "in2life, Δεκ. 2026",
+"url": "https://www.in2life.gr/article/2018371/ta-mpar-toy-fetinoy-heimona",
+"hours": [
+19,
+26
+],
+"hoursKnown": false
+},
+{
+"id": "spakoina",
+"name": "Spakoina",
+"type": "bar",
+"area": "Εξάρχεια",
+"addr": "Ακαδημίας 69",
+"price": 8,
+"priceKnown": true,
+"dur": 75,
+"moods": [
+"social",
+"adventure"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 2,
+"desc": "Μενού με χιούμορ και μισά ποτά στα 5€",
+"tip": "Δοκίμασε δύο μισά ποτά αντί για ένα ολόκληρο. Έχει και κελάρι στο υπόγειο.",
+"src": "in2life, Δεκ. 2026",
+"url": "https://www.in2life.gr/article/2018371/ta-mpar-toy-fetinoy-heimona",
+"hours": [
+19,
+26.5
+],
+"hoursKnown": false,
+"phone": "693 8426929"
+},
+{
+"id": "remali",
+"name": "Remali",
+"type": "barday",
+"area": "Κυψέλη",
+"addr": "Ιωάννου Δροσοπούλου 73-75",
+"price": 10,
+"priceKnown": false,
+"dur": 75,
+"moods": [
+"chill",
+"romantic",
+"social"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 3,
+"desc": "Φούρνος τη μέρα, κεριά και κοκτέιλ το βράδυ",
+"tip": "Πρωί για τον φούρνο, βράδυ για πατάτες με γκοργκοντζόλα και αντσούγια.",
+"src": "in2life, Δεκ. 2026",
+"url": "https://www.in2life.gr/article/2018371/ta-mpar-toy-fetinoy-heimona",
+"hours": [
+10,
+25
+],
+"hoursKnown": false
+},
+{
+"id": "magdalena",
+"name": "Magdalena",
+"type": "bar",
+"area": "Παγκράτι",
+"addr": "Εριφύλης 1",
+"price": 12,
+"priceKnown": false,
+"dur": 75,
+"moods": [
+"romantic",
+"chill",
+"social"
+],
+"who": [
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 2,
+"desc": "Ιταλικό aperitivo με Sicilian Fizz",
+"tip": "Sicilian Fizz ή Hugo Spritz με ιταλικά τυριά και αλλαντικά κομμένα εκείνη την ώρα.",
+"src": "in2life, Δεκ. 2026",
+"url": "https://www.in2life.gr/article/2018371/ta-mpar-toy-fetinoy-heimona",
+"hours": [
+17,
+25.5
+],
+"hoursKnown": false,
+"phone": "210 7226039"
+},
+{
+"id": "foyer",
+"name": "Foyer Espresso Bar",
+"type": "coffee",
+"area": "Παγκράτι",
+"addr": "Βρυάξιδος 2",
+"price": 5,
+"priceKnown": true,
+"dur": 45,
+"moods": [
+"chill",
+"food"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 2,
+"desc": "Μοντέρνο espresso bar με φίλτρο και γλυκά φούρνου",
+"tip": "Ζήτα το φίλτρο της ημέρας και κάτι από τον φούρνο.",
+"src": "Sprudge",
+"url": "https://sprudge.com/the-sprudge-guide-to-coffee-in-athens-greece-889420.html",
+"hours": [
+8.5,
+19
+],
+"hoursKnown": false
+},
+{
+"id": "omsom",
+"name": "Omsom",
+"type": "coffee",
+"area": "Κουκάκι",
+"addr": "Βεΐκου 110",
+"price": 5,
+"priceKnown": true,
+"dur": 50,
+"moods": [
+"chill",
+"social"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 2,
+"desc": "Μπάρα με pour-over, κουβέντα και πίτσες",
+"tip": "Pour-over στη μπάρα. Έχει και πίτσα.",
+"src": "Sprudge",
+"url": "https://sprudge.com/the-sprudge-guide-to-coffee-in-athens-greece-889420.html",
+"hours": [
+8.5,
+19
+],
+"hoursKnown": false
+},
+{
+"id": "myller",
+"name": "Myller Coffee Shop",
+"type": "coffee",
+"area": "Ψυρρή",
+"addr": "Κατσικογιάννη 9",
+"price": 4,
+"priceKnown": true,
+"dur": 40,
+"moods": [
+"social",
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 2,
+"desc": "Γωνιακό στέκι με γκράφιτι και freddo",
+"tip": "Freddo στο χέρι και βόλτα στα στενά.",
+"src": "Sprudge",
+"url": "https://sprudge.com/the-sprudge-guide-to-coffee-in-athens-greece-889420.html",
+"hours": [
+8.5,
+19
+],
+"hoursKnown": false
+},
+{
+"id": "darg",
+"name": "Darg",
+"type": "coffee",
+"area": "Νέος Κόσμος",
+"addr": "Ευρυδάμαντος 38",
+"price": 4,
+"priceKnown": true,
+"dur": 45,
+"moods": [
+"chill",
+"culture"
+],
+"who": [
+"solo",
+"couple"
+],
+"indoor": true,
+"buzz": 2,
+"desc": "Μικρό καφεκοπτείο με κολάζ στους τοίχους",
+"tip": "Μέτριο προς ανοιχτό καβούρδισμα, καλύτερο σε φίλτρο.",
+"src": "Sprudge",
+"url": "https://sprudge.com/the-sprudge-guide-to-coffee-in-athens-greece-889420.html",
+"hours": [
+8.5,
+19
+],
+"hoursKnown": false
+},
+{
+"id": "anana",
+"name": "Anäna",
+"type": "coffee",
+"area": "Σύνταγμα",
+"addr": "Πραξιτέλους 33",
+"price": 5,
+"priceKnown": true,
+"dur": 50,
+"moods": [
+"chill",
+"food"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": true,
+"buzz": 2,
+"desc": "Φυτικό μενού, γλυκά και δικό του καβούρδισμα",
+"tip": "Τα γλυκά αλλάζουν συχνά, δες πρώτα τη βιτρίνα.",
+"src": "Sprudge",
+"url": "https://sprudge.com/the-sprudge-guide-to-coffee-in-athens-greece-889420.html",
+"hours": [
+8.5,
+19
+],
+"hoursKnown": false
+},
+{
+"id": "underdog",
+"name": "The Underdog",
+"type": "coffee",
+"area": "Θησείο",
+"addr": "Ηρακλειδών 8",
+"price": 4,
+"priceKnown": true,
+"dur": 50,
+"moods": [
+"chill",
+"romantic",
+"social"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": true,
+"buzz": 2,
+"desc": "Πολυώροφο specialty δίπλα στον πεζόδρομο",
+"tip": "Ανέβα στους πάνω ορόφους για πιο ήσυχο τραπέζι.",
+"src": "Sprudge",
+"url": "https://sprudge.com/the-sprudge-guide-to-coffee-in-athens-greece-889420.html",
+"hours": [
+8.5,
+19
+],
+"hoursKnown": false
+},
+{
+"id": "mokka",
+"name": "Mokka",
+"type": "coffee",
+"area": "Μοναστηράκι",
+"addr": "Αθηνάς 44",
+"price": 4,
+"priceKnown": true,
+"dur": 40,
+"moods": [
+"culture",
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"family"
+],
+"indoor": true,
+"buzz": 1,
+"desc": "Ελληνικός στη χόβολη απέναντι στη Βαρβάκειο",
+"tip": "Ελληνικός στη χόβολη, όχι εσπρέσο.",
+"src": "Sprudge",
+"url": "https://sprudge.com/the-sprudge-guide-to-coffee-in-athens-greece-889420.html",
+"hours": [
+8.5,
+19
+],
+"hoursKnown": false
+},
+{
+"id": "taf",
+"name": "Taf Coffee",
+"type": "coffee",
+"area": "Εξάρχεια",
+"addr": "Εμμανουήλ Μπενάκη 7",
+"price": 4,
+"priceKnown": true,
+"dur": 40,
+"moods": [
+"chill",
+"food"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 1,
+"desc": "Από τα πρώτα specialty της πόλης",
+"tip": "Πάρε και κόκκους για το σπίτι.",
+"src": "Sprudge",
+"url": "https://sprudge.com/the-sprudge-guide-to-coffee-in-athens-greece-889420.html",
+"hours": [
+8.5,
+19
+],
+"hoursKnown": false
+},
+{
+"id": "kaya",
+"name": "Kaya",
+"type": "coffee",
+"area": "Σύνταγμα",
+"addr": "Βουλής 7, Στοά Μπολάνη",
+"price": 3,
+"priceKnown": false,
+"dur": 20,
+"moods": [
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 1,
+"desc": "Εσπρέσο στο όρθιο μέσα στη στοά",
+"src": "Sprudge",
+"url": "https://sprudge.com/the-sprudge-guide-to-coffee-in-athens-greece-889420.html",
+"hours": [
+8.5,
+19
+],
+"hoursKnown": false
+},
+{
+"id": "zudi",
+"name": "Zudi Coffee Co",
+"type": "coffee",
+"area": "Μαρούσι",
+"addr": "Ηροδότου 31",
+"price": 5,
+"priceKnown": true,
+"dur": 50,
+"moods": [
+"chill",
+"food"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": true,
+"buzz": 2,
+"desc": "Ευρύχωρο specialty με αίσθηση γειτονιάς",
+"tip": "Έχει χώρο για να κάτσεις ώρα.",
+"src": "Sprudge",
+"url": "https://sprudge.com/the-sprudge-guide-to-coffee-in-athens-greece-889420.html",
+"hours": [
+8.5,
+19
+],
+"hoursKnown": false
+},
+{
+"id": "oven",
+"name": "Oven Roastery",
+"type": "coffee",
+"area": "Πειραιάς",
+"addr": "Κάστορος 44",
+"price": 4,
+"priceKnown": true,
+"dur": 50,
+"moods": [
+"chill",
+"adventure"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 2,
+"desc": "Νέο καφεκοπτείο σε αποθήκη από μπετόν και ξύλο",
+"tip": "Δες το καβουρδιστήρι μέσα στην αποθήκη.",
+"src": "Sprudge",
+"url": "https://sprudge.com/the-sprudge-guide-to-coffee-in-athens-greece-889420.html",
+"hours": [
+8.5,
+19
+],
+"hoursKnown": false
+},
+{
+"id": "materia",
+"name": "Materia Prima",
+"type": "barday",
+"area": "Κουκάκι",
+"addr": "Φαλήρου 68",
+"price": 14,
+"priceKnown": false,
+"dur": 80,
+"moods": [
+"romantic",
+"chill",
+"food"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 1,
+"desc": "Φυσικά κρασιά, και καφές τη μέρα",
+"src": "Athens Tourism, 12/2026",
+"url": "https://www.athenstourism.org/athens-food-guide/best-cafes-coffee-shops-athens-greece/",
+"hours": [
+10,
+25
+],
+"hoursKnown": false
+},
+{
+"id": "tristrato",
+"name": "Τρίστρατο",
+"type": "sweet",
+"area": "Πλάκα",
+"addr": "Δαιδάλου 34",
+"price": 7,
+"priceKnown": true,
+"dur": 50,
+"moods": [
+"romantic",
+"chill",
+"culture"
+],
+"who": [
+"solo",
+"couple",
+"family"
+],
+"indoor": true,
+"buzz": 1,
+"desc": "Παλιό καφέ με αυλή και ποιητική βιβλιοθήκη",
+"src": "Athens Tourism, 12/2026",
+"url": "https://www.athenstourism.org/athens-food-guide/best-cafes-coffee-shops-athens-greece/",
+"hours": [
+10,
+23
+],
+"hoursKnown": false
+},
+{
+"id": "klepsidra",
+"name": "Κλεψύδρα",
+"type": "sweet",
+"area": "Πλάκα",
+"addr": "Κλεψύδρας 4",
+"price": 7,
+"priceKnown": true,
+"dur": 50,
+"moods": [
+"romantic",
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"family"
+],
+"indoor": false,
+"buzz": 1,
+"desc": "Λουλουδιασμένη αυλή κάτω από την Ακρόπολη",
+"src": "Athens Tourism, 12/2026",
+"url": "https://www.athenstourism.org/athens-food-guide/best-cafes-coffee-shops-athens-greece/",
+"hours": [
+10,
+23
+],
+"hoursKnown": false
+},
+{
+"id": "yiasemi",
+"name": "Γιασεμί",
+"type": "sweet",
+"area": "Πλάκα",
+"addr": "Μνησικλέους 23",
+"price": 9,
+"priceKnown": true,
+"dur": 60,
+"moods": [
+"romantic",
+"chill",
+"food"
+],
+"who": [
+"couple",
+"friends",
+"family"
+],
+"indoor": false,
+"buzz": 1,
+"desc": "Καφέ στα σκαλάκια της Πλάκας",
+"src": "Athens Tourism, 12/2026",
+"url": "https://www.athenstourism.org/athens-food-guide/best-cafes-coffee-shops-athens-greece/",
+"hours": [
+10,
+23
+],
+"hoursKnown": false
+},
+{
+"id": "lukumades",
+"name": "Lukumades",
+"type": "sweet",
+"area": "Μοναστηράκι",
+"addr": "Αιόλου 21",
+"price": 6,
+"priceKnown": false,
+"dur": 25,
+"moods": [
+"food",
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": true,
+"buzz": 1,
+"desc": "Λουκουμάδες με μέλι στο κέντρο",
+"src": "Athens Tourism, 12/2026",
+"url": "https://www.athenstourism.org/athens-food-guide/best-cafes-coffee-shops-athens-greece/",
+"hours": [
+10,
+23
+],
+"hoursKnown": false
+},
+{
+"id": "acromus",
+"name": "Μουσείο Ακρόπολης",
+"type": "culture",
+"area": "Μακρυγιάννη",
+"addr": "Διονυσίου Αρεοπαγίτου 15",
+"price": 20,
+"priceKnown": true,
+"dur": 110,
+"moods": [
+"culture",
+"romantic"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": true,
+"buzz": 1,
+"desc": "Τα γλυπτά του Παρθενώνα με θέα τον βράχο",
+"tip": "Τελευταία είσοδος μισή ώρα πριν κλείσει. Άφησε την αίθουσα του Παρθενώνα για το τέλος.",
+"src": "Μουσείο Ακρόπολης",
+"url": "https://www.theacropolismuseum.gr/en/plan-your-visit",
+"hours": [
+9,
+17
+],
+"hoursKnown": true,
+"byDay": {
+"1": [
+9,
+17
+],
+"2": [
+9,
+17
+],
+"3": [
+9,
+17
+],
+"4": [
+9,
+17
+],
+"5": [
+9,
+22
+],
+"6": [
+9,
+20
+],
+"0": [
+9,
+20
+]
+}
+},
+{
+"id": "emst",
+"name": "ΕΜΣΤ",
+"type": "culture",
+"area": "Νέος Κόσμος",
+"addr": "Καλλιρρόης & Αμβρ. Φραντζή",
+"price": 10,
+"priceKnown": false,
+"dur": 90,
+"moods": [
+"culture",
+"adventure"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": true,
+"buzz": 2,
+"desc": "Σύγχρονη τέχνη στο παλιό εργοστάσιο Φιξ",
+"tip": "Τελευταία είσοδος στις 18:30, την Πέμπτη στις 21:30.",
+"src": "ΕΜΣΤ",
+"url": "https://www.emst.gr/en/visit",
+"hours": [
+9,
+17
+],
+"hoursKnown": true,
+"byDay": {
+"0": [
+11,
+19
+],
+"2": [
+11,
+19
+],
+"3": [
+11,
+19
+],
+"5": [
+11,
+19
+],
+"6": [
+11,
+19
+],
+"4": [
+11,
+22
+]
+},
+"closed": [
+1
+]
+},
+{
+"id": "kpisn",
+"name": "Πάρκο Σταύρος Νιάρχος",
+"type": "walk",
+"area": "Καλλιθέα",
+"addr": "Λεωφ. Συγγρού 364",
+"price": 0,
+"priceKnown": true,
+"dur": 75,
+"moods": [
+"chill",
+"romantic",
+"culture"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": false,
+"buzz": 2,
+"desc": "Κήποι, κανάλι και θέα στον Σαρωνικό από τον Φάρο",
+"tip": "Περπάτα δίπλα στο κανάλι και ανέβα στον Φάρο.",
+"src": "ΚΠΙΣΝ, ελεύθερη είσοδος",
+"url": "https://www.lifo.gr/culture/hiliades-episkeptes-ston-hristoygenniatiko-kosmo-toy-kentroy-politismoy-idryma-stayros",
+"hours": [
+7,
+24
+],
+"hoursKnown": false
+},
+{
+"id": "filopappou",
+"name": "Λόφος Φιλοπάππου",
+"type": "walk",
+"area": "Θησείο",
+"addr": "Είσοδος Αγ. Δημητρίου Λουμπαρδιάρη",
+"price": 0,
+"priceKnown": true,
+"dur": 55,
+"moods": [
+"romantic",
+"chill",
+"adventure"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": false,
+"buzz": 1,
+"desc": "Η πιο καθαρή θέα στην Ακρόπολη",
+"tip": "Πλακόστρωτο ως το μνημείο, περίπου 15-20 λεπτά ανάβαση. Κλειστά παπούτσια, γιατί το μάρμαρο γλιστρά.",
+"src": "Γενική γνώση, θέλει έλεγχο",
+"hours": [
+7.5,
+18
+],
+"hoursKnown": false
+},
+{
+"id": "lykavittos",
+"name": "Λυκαβηττός με τα πόδια",
+"type": "walk",
+"area": "Κολωνάκι",
+"addr": "Ανάβαση από Αριστίππου",
+"price": 0,
+"priceKnown": true,
+"dur": 65,
+"moods": [
+"adventure",
+"romantic"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": false,
+"buzz": 1,
+"desc": "Ανάβαση για όλη την πόλη στο πιάτο",
+"tip": "Από την Αριστίππου ξεκινούν τα σκαλιά. Πάρε νερό και αντιανεμικό.",
+"src": "Γενική γνώση, θέλει έλεγχο",
+"hours": [
+7.5,
+18
+],
+"hoursKnown": false
+},
+{
+"id": "anafiotika",
+"name": "Αναφιώτικα",
+"type": "walk",
+"area": "Πλάκα",
+"addr": "Στράτωνος",
+"price": 0,
+"priceKnown": true,
+"dur": 45,
+"moods": [
+"romantic",
+"chill",
+"culture"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": false,
+"buzz": 1,
+"desc": "Νησιώτικα σοκάκια στην πλαγιά του βράχου",
+"tip": "Ξεκίνα από τη Στράτωνος και κράτα χαμηλά τη φωνή, είναι σπίτια ανθρώπων.",
+"src": "Γενική γνώση, θέλει έλεγχο",
+"hours": [
+7.5,
+18
+],
+"hoursKnown": false
+},
+{
+"id": "kipos",
+"name": "Εθνικός Κήπος",
+"type": "walk",
+"area": "Σύνταγμα",
+"addr": "Λεωφ. Αμαλίας 1",
+"price": 0,
+"priceKnown": true,
+"dur": 40,
+"moods": [
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": false,
+"buzz": 1,
+"desc": "Σκιά και ησυχία δίπλα στη Βουλή",
+"tip": "Μπες από την Αμαλίας και βγες προς το Ζάππειο.",
+"src": "Γενική γνώση, θέλει έλεγχο",
+"hours": [
+7.5,
+18
+],
+"hoursKnown": false
+},
+{
+"id": "avissinias",
+"name": "Παζάρι στην Αβησσυνίας",
+"type": "shop",
+"area": "Μοναστηράκι",
+"addr": "Πλατεία Αβησσυνίας",
+"price": 0,
+"priceKnown": true,
+"dur": 50,
+"moods": [
+"adventure",
+"culture",
+"social"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": false,
+"buzz": 1,
+"desc": "Παλαιοπωλεία, βινύλια και έπιπλα, στα φόρτε του την Κυριακή",
+"tip": "Κυριακή πρωί έχει τον περισσότερο κόσμο και τα περισσότερα τραπεζάκια.",
+"src": "Γενική γνώση, θέλει έλεγχο",
+"hours": [
+10,
+17
+],
+"hoursKnown": false
+},
+{
+"id": "varvakeios",
+"name": "Βαρβάκειος Αγορά",
+"type": "shop",
+"area": "Μοναστηράκι",
+"addr": "Αθηνάς 42",
+"price": 0,
+"priceKnown": true,
+"dur": 35,
+"moods": [
+"food",
+"adventure",
+"culture"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 1,
+"desc": "Η κεντρική αγορά στην πιο δυνατή της ώρα",
+"tip": "Πήγαινε πριν το μεσημέρι. Κυριακή είναι κλειστά.",
+"src": "Γενική γνώση, θέλει έλεγχο",
+"hours": [
+8,
+15
+],
+"hoursKnown": false,
+"closed": [
+0
+]
+},
+{
+"id": "areopagitou",
+"name": "Πεζόδρομος Αρεοπαγίτου",
+"type": "walk",
+"area": "Θησείο",
+"addr": "Διονυσίου Αρεοπαγίτου",
+"price": 0,
+"priceKnown": true,
+"dur": 45,
+"moods": [
+"romantic",
+"chill",
+"culture",
+"social"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": false,
+"buzz": 1,
+"desc": "Βόλτα γύρω από τη φωτισμένη Ακρόπολη",
+"tip": "Ξεκίνα από το Θησείο και κατέβα προς το Μουσείο.",
+"src": "Γενική γνώση, θέλει έλεγχο",
+"hours": [
+7,
+24
+],
+"hoursKnown": false
+},
+{
+"id": "fokionos",
+"name": "Πεζόδρομος Φωκίωνος Νέγρη",
+"type": "walk",
+"area": "Κυψέλη",
+"addr": "Φωκίωνος Νέγρη",
+"price": 0,
+"priceKnown": true,
+"dur": 35,
+"moods": [
+"chill",
+"social"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": false,
+"buzz": 1,
+"desc": "Δέντρα, παγκάκια και η Δημοτική Αγορά",
+"tip": "Πέρνα μέσα από τη Δημοτική Αγορά, συχνά έχει κάποια δράση.",
+"src": "Γενική γνώση, θέλει έλεγχο",
+"hours": [
+7,
+24
+],
+"hoursKnown": false
+},
+{
+"id": "flisvos",
+"name": "Μαρίνα Φλοίσβου",
+"type": "walk",
+"area": "Παλαιό Φάληρο",
+"addr": "Μαρίνα Φλοίσβου",
+"price": 0,
+"priceKnown": true,
+"dur": 60,
+"moods": [
+"chill",
+"romantic"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": false,
+"buzz": 1,
+"desc": "Περπάτημα δίπλα στη θάλασσα",
+"tip": "Περπάτα ως την άκρη της μαρίνας.",
+"src": "Γενική γνώση, θέλει έλεγχο",
+"hours": [
+7,
+24
+],
+"hoursKnown": false
+},
+{
+"id": "kastella",
+"name": "Καστέλλα και Μικρολίμανο",
+"type": "walk",
+"area": "Καστέλλα",
+"addr": "Λόφος Προφήτη Ηλία",
+"price": 0,
+"priceKnown": true,
+"dur": 65,
+"moods": [
+"romantic",
+"chill",
+"adventure"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": false,
+"buzz": 1,
+"desc": "Από τον λόφο κάτω στο λιμανάκι",
+"tip": "Ξεκίνα από τον Προφήτη Ηλία, ώστε να είναι όλο κατηφόρα.",
+"src": "Γενική γνώση, θέλει έλεγχο",
+"hours": [
+7,
+24
+],
+"hoursKnown": false
+},
+{
+"id": "sounio",
+"name": "Ηλιοβασίλεμα στο Σούνιο",
+"type": "walk",
+"area": "Σούνιο",
+"addr": "Ακρωτήριο Σούνιο",
+"price": 0,
+"priceKnown": true,
+"dur": 70,
+"moods": [
+"romantic",
+"adventure"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": false,
+"buzz": 1,
+"desc": "Παραλιακή διαδρομή ως το ακρωτήριο (ο ναός έχει εισιτήριο)",
+"tip": "Φτάσε μία ώρα πριν τη δύση.",
+"src": "Γενική γνώση, θέλει έλεγχο",
+"hours": [
+7.5,
+18
+],
+"hoursKnown": false
+},
+{
+"id": "arthive",
+"name": "Art Hive",
+"type": "workshop",
+"area": "Αμπελόκηποι",
+"addr": "Μαιανδρουπόλεως 17",
+"price": 45,
+"priceKnown": false,
+"dur": 150,
+"moods": [
+"adventure",
+"culture",
+"social"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 3,
+"desc": "Γλυπτική, κερί, ρητίνη, δέρμα και μαχαιροποιία",
+"tip": "Βάση είναι η γλυπτική, αλλά έχει και μονοήμερα σε κερί, ρητίνη, δέρμα ή μαχαίρι. Πας άνετα και χωρίς παρέα.",
+"src": "Athens Hot Spots, Δεκ. 2026",
+"url": "https://www.athenshotspots.gr/2026/12/art-hive-athens.html",
+"hours": [
+11,
+21
+],
+"hoursKnown": false,
+"link": "https://arthive.gr",
+"book": true
+},
+{
+"id": "crayclay",
+"name": "Cray Clay",
+"type": "workshop",
+"area": "Εξάρχεια",
+"addr": "Δεληγιάννη 18",
+"price": 30,
+"priceKnown": true,
+"dur": 150,
+"moods": [
+"adventure",
+"culture",
+"chill",
+"romantic"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 2,
+"desc": "Πηλοπλαστική με το χέρι για αρχάριους",
+"tip": "Κράτα στο μυαλό ότι το κομμάτι ολοκληρώνεται σε δύο συναντήσεις: πλάσιμο, και μετά φινίρισμα και χρώμα.",
+"src": "Cray Clay",
+"url": "https://crayclay.com/classes/",
+"hours": [
+11,
+21
+],
+"hoursKnown": true,
+"phone": "213 0484487",
+"link": "https://crayclay.as.me",
+"book": true,
+"byDay": {
+"2": [
+14,
+21
+],
+"3": [
+11,
+21.5
+],
+"4": [
+14,
+21
+],
+"5": [
+14,
+21
+],
+"6": [
+11,
+19.5
+]
+},
+"closed": [
+0,
+1
+]
+},
+{
+"id": "katokosmos",
+"name": "ο κάτω κόσμος",
+"type": "workshop",
+"area": "Νέος Κόσμος",
+"addr": "Ηρακλέους 29",
+"price": 35,
+"priceKnown": true,
+"dur": 120,
+"moods": [
+"adventure",
+"culture",
+"chill",
+"romantic"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": true,
+"buzz": 2,
+"desc": "Τροχός κεραμικής ή κατασκευή με το χέρι",
+"tip": "Τροχός 35€, με το χέρι 30€, παιδικό 25€. Βάλε ρούχα που λερώνονται.",
+"src": "ο κάτω κόσμος",
+"url": "https://studiokatokosmos.com/el",
+"hours": [
+17,
+21.5
+],
+"hoursKnown": false,
+"phone": "698 9274437",
+"link": "https://studiokatokosmos.com/el/classes",
+"book": true,
+"closed": [
+0,
+5,
+6
+]
+},
+{
+"id": "loop",
+"name": "Loop Around",
+"type": "workshop",
+"area": "Κυψέλη",
+"addr": "Πεστών 28",
+"price": 60,
+"priceKnown": false,
+"dur": 180,
+"moods": [
+"adventure",
+"social",
+"culture"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 3,
+"desc": "Tufting: φτιάχνεις το δικό σου χαλάκι",
+"tip": "Διάλεξε απλό σχέδιο με λίγα χρώματα για πρώτη φορά.",
+"src": "Athens Voice Look, Ιουλ. 2026",
+"url": "https://look.athensvoice.gr/look/lifestyle/972056/auta-einai-ta-pio-hot-hobi-pou-boreis-na-xekiniseis-auti-ti-stigmi-stin-athina/",
+"hours": [
+11,
+21
+],
+"hoursKnown": false,
+"book": true
+},
+{
+"id": "atelio",
+"name": "A.telio Art Studio",
+"type": "workshop",
+"area": "Χαλάνδρι",
+"addr": "Σοφοκλή Βενιζέλου 35",
+"price": 50,
+"priceKnown": false,
+"dur": 150,
+"moods": [
+"adventure",
+"social",
+"culture"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 2,
+"desc": "Tufting, κεραμική, μακραμέ, κέντημα και papier-mâché",
+"tip": "Πες τους από πριν ποια τεχνική θέλεις.",
+"src": "Athens Voice Look, Ιουλ. 2026",
+"url": "https://look.athensvoice.gr/look/lifestyle/972056/auta-einai-ta-pio-hot-hobi-pou-boreis-na-xekiniseis-auti-ti-stigmi-stin-athina/",
+"hours": [
+11,
+21
+],
+"hoursKnown": false,
+"book": true
+},
+{
+"id": "pilos",
+"name": "Pilos Studio",
+"type": "workshop",
+"area": "Κυψέλη",
+"addr": "Κεφαλληνίας 2Α",
+"price": 35,
+"priceKnown": false,
+"dur": 120,
+"moods": [
+"adventure",
+"culture",
+"romantic"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": true,
+"buzz": 2,
+"desc": "Κούπες, μπολ και βάζα στον τροχό ή με το χέρι",
+"tip": "Για αρχάριους, η κούπα είναι καλό πρώτο κομμάτι.",
+"src": "Athens Voice Look, Ιουλ. 2026",
+"url": "https://look.athensvoice.gr/look/lifestyle/972056/auta-einai-ta-pio-hot-hobi-pou-boreis-na-xekiniseis-auti-ti-stigmi-stin-athina/",
+"hours": [
+11,
+21
+],
+"hoursKnown": false,
+"book": true
+},
+{
+"id": "hearts",
+"name": "Hearts & Crafts Studio",
+"type": "workshop",
+"area": "Κουκάκι",
+"addr": "Ζαχαρίτσα 25",
+"price": 30,
+"priceKnown": false,
+"dur": 120,
+"moods": [
+"chill",
+"culture",
+"social"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 2,
+"desc": "Scrapbooking και junk journaling",
+"tip": "Μάζεψε φωτογραφίες, εισιτήρια και σημειώματα από πριν.",
+"src": "Athens Voice Look, Ιουλ. 2026",
+"url": "https://look.athensvoice.gr/look/lifestyle/972056/auta-einai-ta-pio-hot-hobi-pou-boreis-na-xekiniseis-auti-ti-stigmi-stin-athina/",
+"hours": [
+11,
+21
+],
+"hoursKnown": false,
+"book": true
+},
+{
+"id": "pawyoga",
+"name": "Puppy yoga με την Paw Yoga",
+"type": "move",
+"area": "Αργυρούπολη",
+"addr": "Yama Yoga & Pilates, Θουκυδίδου 8-10",
+"price": 40,
+"priceKnown": false,
+"dur": 60,
+"moods": [
+"adventure",
+"social",
+"romantic",
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 3,
+"desc": "Μία ώρα ήπια γιόγκα με κουτάβια γύρω σου",
+"tip": "Για 18 και πάνω. Το στρώμα περιλαμβάνεται και έχει χρόνο για παιχνίδι πριν και μετά.",
+"src": "GetYourGuide",
+"url": "https://www.getyourguide.com/athens-l91/athens-puppy-yoga-class-t1196404/",
+"hours": [
+11,
+21
+],
+"hoursKnown": false,
+"link": "https://www.getyourguide.com/athens-l91/athens-puppy-yoga-class-t1196404/",
+"book": true
+},
+{
+"id": "boulder",
+"name": "Πρώτο μάθημα bouldering",
+"type": "move",
+"area": "Νέο Ηράκλειο",
+"addr": "Προβελεγγίου 4",
+"price": 15,
+"priceKnown": true,
+"dur": 60,
+"moods": [
+"adventure",
+"social"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": true,
+"buzz": 2,
+"desc": "Αναρρίχηση χωρίς σχοινί, πάνω από παχύ στρώμα",
+"tip": "Ο εξοπλισμός περιλαμβάνεται. Φόρα φόρμα.",
+"src": "Unlimited Adrenaline",
+"url": "https://www.app.unlimited-adrenaline.gr/bouldering-introductory-course-athens/a/en/797",
+"hours": [
+11,
+21
+],
+"hoursKnown": false,
+"link": "https://www.app.unlimited-adrenaline.gr/bouldering-introductory-course-athens/a/en/797",
+"book": true
+},
+{
+"id": "railbike",
+"name": "Railbiking στα Μέγαρα",
+"type": "move",
+"area": "Μέγαρα",
+"addr": "28ης Οκτωβρίου 197",
+"price": 30,
+"priceKnown": true,
+"dur": 135,
+"moods": [
+"adventure",
+"social"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": false,
+"buzz": 2,
+"desc": "14 χλμ. πετάλι σε παλιά σιδηροδρομική γραμμή",
+"tip": "Διαδρομή πάνω από δύο ώρες με σήραγγες και θέα στον Σαρωνικό. Μόνο Ιούνιο με Αύγουστο.",
+"src": "Athens Voice Look, Ιουλ. 2026",
+"url": "https://look.athensvoice.gr/look/lifestyle/972056/auta-einai-ta-pio-hot-hobi-pou-boreis-na-xekiniseis-auti-ti-stigmi-stin-athina/",
+"hours": [
+11,
+21
+],
+"hoursKnown": false,
+"link": "https://rail-biking.com",
+"book": true,
+"months": [
+6,
+7,
+8
+]
+},
+{
+"id": "kaissa",
+"name": "Kaissa Cafe",
+"type": "play",
+"area": "Κυψέλη",
+"addr": "Αγίας Ζώνης 54",
+"price": 8,
+"priceKnown": false,
+"dur": 110,
+"moods": [
+"social",
+"chill"
+],
+"who": [
+"couple",
+"friends",
+"family"
+],
+"indoor": true,
+"buzz": 2,
+"desc": "Επιτραπέζια σε μεγάλα κοινά τραπέζια",
+"tip": "Ζήτα παιχνίδι ανάλογα με τα άτομα και τον χρόνο σας.",
+"src": "This is Athens",
+"url": "https://www.thisisathens.org/cafes-bakeries/kaissa-cafe",
+"hours": [
+12,
+24.5
+],
+"hoursKnown": false,
+"phone": "211 4110320"
+},
+{
+"id": "playhouse",
+"name": "Playhouse Athens",
+"type": "play",
+"area": "Μοναστηράκι",
+"addr": "Παναγή Σκουζέ 3",
+"price": 9,
+"priceKnown": false,
+"dur": 110,
+"moods": [
+"social",
+"chill"
+],
+"who": [
+"couple",
+"friends",
+"family"
+],
+"indoor": true,
+"buzz": 1,
+"desc": "Καφέ με μεγάλη συλλογή επιτραπέζιων",
+"tip": "Υπάρχουν άνθρωποι που σας εξηγούν τους κανόνες.",
+"src": "MapQuest",
+"url": "https://www.mapquest.com/gr/playhouse-athens-527593727",
+"hours": [
+12,
+24.5
+],
+"hoursKnown": false,
+"gone": "Στη διεύθυνση λειτουργεί πλέον άλλο play café"
+},
+{
+"id": "sixrings",
+"name": "SIX RINGS",
+"type": "shop",
+"area": "Βικτώρια",
+"addr": "Πατησίων 99",
+"price": 0,
+"priceKnown": true,
+"dur": 60,
+"moods": [
+"culture",
+"social",
+"adventure"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 3,
+"desc": "Concept store του Ιδρύματος Ωνάση, στημένο σαν σπίτι",
+"tip": "Κάθε δωμάτιο έχει άλλο θέμα: Yohji Yamamoto στο σαλόνι, βιβλία του Hyper Hypo στη βιβλιοθήκη, αρώματα στην κρεβατοκάμαρα.",
+"src": "Αθηνόραμα, Δεκ. 2026",
+"url": "https://www.athinorama.gr/texnes/3082615/mesa-sto-six-rings-to-neo-concept-store-apo-to-idruma-onasi-domatio-domatio/",
+"hours": [
+10,
+20
+],
+"hoursKnown": true,
+"phone": "213 0178157",
+"closed": [
+0
+]
+},
+{
+"id": "discobole",
+"name": "Discobole",
+"type": "shop",
+"area": "Εξάρχεια",
+"addr": "Χαριλάου Τρικούπη 24, στοά",
+"price": 0,
+"priceKnown": true,
+"dur": 35,
+"moods": [
+"culture",
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 1,
+"desc": "Δισκάδικο από το 1983",
+"tip": "Είναι μέσα στη στοά, μην το προσπεράσεις.",
+"src": "Discobole",
+"url": "https://discobole.gr/",
+"hours": [
+10.5,
+18.5
+],
+"hoursKnown": false,
+"closed": [
+0
+]
+},
+{
+"id": "vinylios",
+"name": "Mr. Vinylios",
+"type": "shop",
+"area": "Μοναστηράκι",
+"addr": "Ηφαίστου 24, στοά",
+"price": 0,
+"priceKnown": true,
+"dur": 35,
+"moods": [
+"culture",
+"adventure"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 1,
+"desc": "Χιλιάδες δίσκοι από έναν συλλέκτη",
+"tip": "Άσε χρόνο για ξεφύλλισμα.",
+"src": "Oneman, 2023",
+"url": "https://www.oneman.gr/onecity/urban/7-diskadika-sto-athinaiko-kentro-pou-tous-exoume-adinamia/",
+"hours": [
+10.5,
+18.5
+],
+"hoursKnown": false
+},
+{
+"id": "lofi",
+"name": "LoFi Concept",
+"type": "shop",
+"area": "Κουκάκι",
+"addr": "Οδυσσέα Ανδρούτσου 38",
+"price": 0,
+"priceKnown": true,
+"dur": 30,
+"moods": [
+"culture",
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 1,
+"desc": "Δισκάδικο της γειτονιάς",
+"src": "Oneman, 2023",
+"url": "https://www.oneman.gr/onecity/urban/7-diskadika-sto-athinaiko-kentro-pou-tous-exoume-adinamia/",
+"hours": [
+10.5,
+18.5
+],
+"hoursKnown": false,
+"closed": [
+0
+]
+},
+{
+"id": "plan59",
+"name": "Plan 59",
+"type": "shop",
+"area": "Εξάρχεια",
+"addr": "Ζωοδόχου Πηγής 59",
+"price": 0,
+"priceKnown": true,
+"dur": 30,
+"moods": [
+"culture",
+"adventure"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 1,
+"desc": "Βινύλια των 60s, 70s και 80s",
+"tip": "Πες τους τι ακούς και άσε τους να προτείνουν.",
+"src": "Oneman, 2023",
+"url": "https://www.oneman.gr/onecity/urban/7-diskadika-sto-athinaiko-kentro-pou-tous-exoume-adinamia/",
+"hours": [
+10.5,
+18.5
+],
+"hoursKnown": false,
+"closed": [
+0
+]
+},
+{
+"id": "underflow",
+"name": "Underflow",
+"type": "shop",
+"area": "Νέος Κόσμος",
+"addr": "Καλλιρρόης 39",
+"price": 0,
+"priceKnown": true,
+"dur": 40,
+"moods": [
+"culture",
+"adventure"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 1,
+"desc": "Δισκάδικο και γκαλερί μαζί",
+"tip": "Δες και τι έχει η γκαλερί.",
+"src": "Vrisko",
+"url": "https://www.vrisko.gr/dir/diskopoleia/athina/",
+"hours": [
+10.5,
+18.5
+],
+"hoursKnown": false,
+"closed": [
+0
+]
+},
+{
+"id": "artind",
+"name": "Art & Industry",
+"type": "shop",
+"area": "Ψυρρή",
+"addr": "Αγίων Ασωμάτων 3",
+"price": 0,
+"priceKnown": true,
+"dur": 35,
+"moods": [
+"adventure",
+"culture"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 1,
+"desc": "Vintage ρούχα με το κιλό και επιλεγμένα κομμάτια",
+"tip": "Το vintage πουλιέται με το κιλό.",
+"src": "Facebook του καταστήματος",
+"url": "https://www.facebook.com/conceptstoreathens/",
+"hours": [
+10.5,
+18.5
+],
+"hoursKnown": false,
+"closed": [
+0
+]
+},
+{
+"id": "casa",
+"name": "Casa Riancour",
+"type": "allday",
+"area": "Αμπελόκηποι",
+"addr": "Λουίζης Ριανκούρ 72",
+"price": 12,
+"priceKnown": false,
+"dur": 75,
+"moods": [
+"chill",
+"social"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 3,
+"desc": "Στέκι γειτονιάς από τον πρωινό καφέ ως τα κοκτέιλ",
+"tip": "Comfort πιάτα και κοκτέιλ όταν βραδιάζει.",
+"src": "Athens Voice, Νοε. 2026",
+"url": "https://www.athensvoice.gr/life/geusi/themata/996760/pou-vgainoume-ton-noemvri-28-nees-afixeis-stin-athina/",
+"hours": [
+9.5,
+24.5
+],
+"hoursKnown": false
+},
+{
+"id": "clo",
+"name": "Clò",
+"type": "food",
+"area": "Ιλίσια",
+"addr": "Βασιλέως Αλεξάνδρου 5-7",
+"price": 14,
+"priceKnown": false,
+"dur": 45,
+"moods": [
+"food",
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": true,
+"buzz": 3,
+"desc": "Ιταλική rosticceria και delicatessen",
+"tip": "Arancini, φρέσκα ζυμαρικά και τιραμισού.",
+"src": "Athens Voice, Νοε. 2026",
+"url": "https://www.athensvoice.gr/life/geusi/themata/996760/pou-vgainoume-ton-noemvri-28-nees-afixeis-stin-athina/",
+"hours": [
+13,
+24
+],
+"hoursKnown": false
+},
+{
+"id": "terpsi",
+"name": "Τέρψη Μεζέ",
+"type": "food",
+"area": "Χαλάνδρι",
+"addr": "Αριστοτέλους 43",
+"price": 22,
+"priceKnown": false,
+"dur": 95,
+"moods": [
+"food",
+"social"
+],
+"who": [
+"couple",
+"friends",
+"family"
+],
+"indoor": true,
+"buzz": 3,
+"desc": "Μεζεδοπωλείο με σύγχρονες πινελιές",
+"tip": "Κατσικομακαρονάδα, και πορτοκαλόπιτα με κρέμα μπουγάτσας και καϊμάκι.",
+"src": "Athens Voice, Νοε. 2026",
+"url": "https://www.athensvoice.gr/life/geusi/themata/996760/pou-vgainoume-ton-noemvri-28-nees-afixeis-stin-athina/",
+"hours": [
+12.5,
+24
+],
+"hoursKnown": false
+},
+{
+"id": "voreia",
+"name": "Βόρεια Ελλάς",
+"type": "food",
+"area": "Σύνταγμα",
+"addr": "Μητροπόλεως 25",
+"price": 18,
+"priceKnown": false,
+"dur": 70,
+"moods": [
+"food",
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": true,
+"buzz": 3,
+"desc": "Σπιτική κουζίνα από την ομάδα του Ergon",
+"tip": "Μουσακάς ή παστίτσιο. Πολλές επιλογές χωρίς κρέας.",
+"src": "Athens Voice, Νοε. 2026",
+"url": "https://www.athensvoice.gr/life/geusi/themata/996760/pou-vgainoume-ton-noemvri-28-nees-afixeis-stin-athina/",
+"hours": [
+13,
+24
+],
+"hoursKnown": false
+},
+{
+"id": "rax",
+"name": "Rax",
+"type": "bar",
+"area": "Ψυρρή",
+"addr": "Καραϊσκάκη 30",
+"price": 13,
+"priceKnown": false,
+"dur": 80,
+"moods": [
+"romantic",
+"chill",
+"social"
+],
+"who": [
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 3,
+"desc": "Wine bar με ελληνικά κρασιά και καναπέδες",
+"tip": "Για ένα ποτήρι μετά τη δουλειά.",
+"src": "Athens Voice, Νοε. 2026",
+"url": "https://www.athensvoice.gr/life/geusi/themata/996760/pou-vgainoume-ton-noemvri-28-nees-afixeis-stin-athina/",
+"hours": [
+17,
+25
+],
+"hoursKnown": false
+},
+{
+"id": "bukoto",
+"name": "Bukoto",
+"type": "coffee",
+"area": "Σύνταγμα",
+"addr": "Πραξιτέλους 14",
+"price": 8,
+"priceKnown": false,
+"dur": 40,
+"moods": [
+"food",
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": true,
+"buzz": 3,
+"desc": "Φούρνος από το Περιστέρι, τώρα και στο κέντρο",
+"tip": "Cinnamon roll ή κρουασάν, και πιάτα με αυγά για brunch.",
+"src": "Athens Voice, Νοε. 2026",
+"url": "https://www.athensvoice.gr/life/geusi/themata/996760/pou-vgainoume-ton-noemvri-28-nees-afixeis-stin-athina/",
+"hours": [
+8.5,
+18
+],
+"hoursKnown": false
+},
+{
+"id": "oneiro",
+"name": "Ένα Όνειρο",
+"type": "food",
+"area": "Νέος Κόσμος",
+"addr": "Πλατεία Χριστιανουπόλεως 3",
+"price": 18,
+"priceKnown": false,
+"dur": 90,
+"moods": [
+"food",
+"social",
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": true,
+"buzz": 3,
+"desc": "Καφέ-μεζεδοπωλείο για όλες τις ηλικίες",
+"tip": "Μικρά πιάτα με μπίρα ή απόσταγμα. Κάποια βράδια έχει live.",
+"src": "Athens Voice, Νοε. 2026",
+"url": "https://www.athensvoice.gr/life/geusi/themata/996760/pou-vgainoume-ton-noemvri-28-nees-afixeis-stin-athina/",
+"hours": [
+12.5,
+24
+],
+"hoursKnown": false
+},
+{
+"id": "senier",
+"name": "Mon Senier",
+"type": "allday",
+"area": "Κυψέλη",
+"addr": "Αγίας Ζώνης 23",
+"price": 13,
+"priceKnown": false,
+"dur": 75,
+"moods": [
+"chill",
+"food",
+"romantic"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": true,
+"buzz": 3,
+"desc": "Ρετρό all-day στέκι",
+"tip": "Babka το πρωί, κεφτεδάκια ή σνίτσελ το βράδυ.",
+"src": "Athens Voice, Νοε. 2026",
+"url": "https://www.athensvoice.gr/life/geusi/themata/996760/pou-vgainoume-ton-noemvri-28-nees-afixeis-stin-athina/",
+"hours": [
+9.5,
+24.5
+],
+"hoursKnown": false
+},
+{
+"id": "yakitori",
+"name": "Adam's Yakitori",
+"type": "food",
+"area": "Νέος Κόσμος",
+"addr": "Μεναίχμου 4",
+"price": 24,
+"priceKnown": false,
+"dur": 90,
+"moods": [
+"social",
+"food",
+"adventure"
+],
+"who": [
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 3,
+"desc": "Καλαμάκια ασιατικού δρόμου με DJ set",
+"tip": "Καλαμάκια και dim sum, με κοκτέιλ του Μάρκου Πρίφτη.",
+"src": "Athens Voice, Νοε. 2026",
+"url": "https://www.athensvoice.gr/life/geusi/themata/996760/pou-vgainoume-ton-noemvri-28-nees-afixeis-stin-athina/",
+"hours": [
+19,
+26
+],
+"hoursKnown": false
+},
+{
+"id": "campa",
+"name": "Campa",
+"type": "bar",
+"area": "Βικτώρια",
+"addr": "Αινιάνος 10",
+"price": 12,
+"priceKnown": false,
+"dur": 75,
+"moods": [
+"romantic",
+"social",
+"chill"
+],
+"who": [
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 3,
+"desc": "Aperitivo bar με ευρωπαϊκή διάθεση",
+"tip": "Spritz με φοκάτσια, ελιές και αλλαντικά.",
+"src": "Athens Voice, Νοε. 2026",
+"url": "https://www.athensvoice.gr/life/geusi/themata/996760/pou-vgainoume-ton-noemvri-28-nees-afixeis-stin-athina/",
+"hours": [
+17,
+25
+],
+"hoursKnown": false
+},
+{
+"id": "laduree",
+"name": "Ladurée",
+"type": "sweet",
+"area": "Κολωνάκι",
+"addr": "Πατριάρχου Ιωακείμ 5",
+"price": 12,
+"priceKnown": false,
+"dur": 45,
+"moods": [
+"romantic",
+"food"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": true,
+"buzz": 3,
+"desc": "Γαλλικά macarons σε κομψό χώρο",
+"tip": "Κουτί με macarons για τον δρόμο.",
+"src": "Athens Voice, Νοε. 2026",
+"url": "https://www.athensvoice.gr/life/geusi/themata/996760/pou-vgainoume-ton-noemvri-28-nees-afixeis-stin-athina/",
+"hours": [
+10,
+20.5
+],
+"hoursKnown": false
+},
+{
+"id": "kalanisa",
+"name": "Kalanisa",
+"type": "food",
+"area": "Ομόνοια",
+"addr": "Στοά Αρσακείου, Σταδίου 44",
+"price": 22,
+"priceKnown": false,
+"dur": 75,
+"moods": [
+"food",
+"social"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": true,
+"buzz": 3,
+"desc": "Θαλασσινά στο τραπέζι ή στο χέρι",
+"tip": "Κριθαρότο με γαρίδες, ή τάκος με σκουμπρί στο χέρι.",
+"src": "Athens Voice, Νοε. 2026",
+"url": "https://www.athensvoice.gr/life/geusi/themata/996760/pou-vgainoume-ton-noemvri-28-nees-afixeis-stin-athina/",
+"hours": [
+13,
+24
+],
+"hoursKnown": false
+},
+{
+"id": "antama",
+"name": "Αντάμα",
+"type": "food",
+"area": "Άνω Πατήσια",
+"addr": "Πλ. Παπαδιαμάντη 1",
+"price": 25,
+"priceKnown": false,
+"dur": 90,
+"moods": [
+"food",
+"chill"
+],
+"who": [
+"couple",
+"friends",
+"family"
+],
+"indoor": true,
+"buzz": 3,
+"desc": "Ελληνικά μαγειρευτά από μικρούς παραγωγούς",
+"tip": "Κρέας από τη Νάξο και τυρί από την Κεφαλονιά.",
+"src": "Athens Voice, Νοε. 2026",
+"url": "https://www.athensvoice.gr/life/geusi/themata/996760/pou-vgainoume-ton-noemvri-28-nees-afixeis-stin-athina/",
+"hours": [
+13,
+24
+],
+"hoursKnown": false
+},
+{
+"id": "louis",
+"name": "Λούης",
+"type": "food",
+"area": "Παγκράτι",
+"addr": "Ερατοσθένους 2",
+"price": 10,
+"priceKnown": false,
+"dur": 40,
+"moods": [
+"food",
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": true,
+"buzz": 3,
+"desc": "Σουβλάκι από την ομάδα του Nob",
+"tip": "Χειροποίητη πίτα με τζατζίκι ή τυροκαυτερή. Οι πατάτες παραγγέλνονται χωριστά.",
+"src": "Athens Voice, Νοε. 2026",
+"url": "https://www.athensvoice.gr/life/geusi/themata/996760/pou-vgainoume-ton-noemvri-28-nees-afixeis-stin-athina/",
+"hours": [
+12.5,
+24
+],
+"hoursKnown": false
+},
+{
+"id": "kanaria",
+"name": "Τα Κανάρια",
+"type": "food",
+"area": "Κεραμεικός",
+"addr": "Κεραμεικού 88",
+"price": 16,
+"priceKnown": false,
+"dur": 90,
+"moods": [
+"food",
+"social",
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 2,
+"desc": "Καφενείο σε νεοκλασικό του 1938",
+"tip": "Γαύρος μαρινάτος, γραβιέρα Σητείας και ρακή. Την Τρίτη έχει ρεμπέτικα.",
+"src": "LiFO, Οκτ. 2026",
+"url": "https://www.lifo.gr/tropos-zois/gefsi/s-aytoys-toys-10-neo-kafenedes-rakes-kai-brunch-na-mas-kernas",
+"hours": [
+12.5,
+24
+],
+"hoursKnown": false,
+"phone": "210 3425166"
+},
+{
+"id": "tragos",
+"name": "Τράγος",
+"type": "allday",
+"area": "Ψυρρή",
+"addr": "Πλατεία Αγίων Αναργύρων",
+"price": 13,
+"priceKnown": false,
+"dur": 75,
+"moods": [
+"chill",
+"food",
+"social"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": true,
+"buzz": 2,
+"desc": "Χαλαρό ρετρό καφενείο όλη μέρα",
+"tip": "Ελληνικός στα κάρβουνα, καγιανάς ή σφακιανή πίτα.",
+"src": "LiFO, Οκτ. 2026",
+"url": "https://www.lifo.gr/tropos-zois/gefsi/s-aytoys-toys-10-neo-kafenedes-rakes-kai-brunch-na-mas-kernas",
+"hours": [
+9.5,
+24.5
+],
+"hoursKnown": false,
+"phone": "210 3231011"
+},
+{
+"id": "kypselaki",
+"name": "Το Κυψελάκι",
+"type": "food",
+"area": "Κυψέλη",
+"addr": "Ιθάκης 1 και Σποράδων 2",
+"price": 15,
+"priceKnown": false,
+"dur": 80,
+"moods": [
+"chill",
+"food",
+"social"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": true,
+"buzz": 2,
+"desc": "Λάπτοπ το πρωί, παρέες το βράδυ",
+"tip": "Γίγαντες, μπιφτεκάκια και ντάκος με τσίπουρο.",
+"src": "LiFO, Οκτ. 2026",
+"url": "https://www.lifo.gr/tropos-zois/gefsi/s-aytoys-toys-10-neo-kafenedes-rakes-kai-brunch-na-mas-kernas",
+"hours": [
+12.5,
+24
+],
+"hoursKnown": false,
+"phone": "210 8831248"
+},
+{
+"id": "miran",
+"name": "Miran Meze",
+"type": "food",
+"area": "Μοναστηράκι",
+"addr": "Ευριπίδου 45",
+"price": 17,
+"priceKnown": false,
+"dur": 70,
+"moods": [
+"food",
+"adventure"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 2,
+"desc": "Κρυμμένο δωμάτιο πίσω από το γνωστό παντοπωλείο",
+"tip": "Λαχματζούν, αρμένικο κεμπάπ και πεϊνιρλί με παστουρμά.",
+"src": "LiFO, Οκτ. 2026",
+"url": "https://www.lifo.gr/tropos-zois/gefsi/s-aytoys-toys-10-neo-kafenedes-rakes-kai-brunch-na-mas-kernas",
+"hours": [
+12.5,
+24
+],
+"hoursKnown": false,
+"phone": "210 3217187"
+},
+{
+"id": "louvron",
+"name": "Λούβρον",
+"type": "food",
+"area": "Παγκράτι",
+"addr": "Ερατοσθένους 6",
+"price": 18,
+"priceKnown": false,
+"dur": 90,
+"moods": [
+"food",
+"romantic",
+"chill"
+],
+"who": [
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 2,
+"desc": "Μωσαϊκό πάτωμα και διάθεση δεκαετίας του '40",
+"tip": "Ρεβίθια λεμονάτα με σαλάμι Λευκάδας, σεφταλιές με γιαούρτι.",
+"src": "LiFO, Οκτ. 2026",
+"url": "https://www.lifo.gr/tropos-zois/gefsi/s-aytoys-toys-10-neo-kafenedes-rakes-kai-brunch-na-mas-kernas",
+"hours": [
+12.5,
+24
+],
+"hoursKnown": false,
+"phone": "210 7016594"
+},
+{
+"id": "flaros",
+"name": "Φλάρος",
+"type": "food",
+"area": "Παγκράτι",
+"addr": "Δαμάρεως 25",
+"price": 25,
+"priceKnown": false,
+"dur": 95,
+"moods": [
+"food",
+"romantic"
+],
+"who": [
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 2,
+"desc": "Ψάρι ημέρας, όλα μαγειρεμένα στη φωτιά",
+"tip": "Γκιουβετσάκι με μοσχάρι για αρχή και μετά ψάρι ημέρας.",
+"src": "LiFO, Οκτ. 2026",
+"url": "https://www.lifo.gr/tropos-zois/gefsi/s-aytoys-toys-10-neo-kafenedes-rakes-kai-brunch-na-mas-kernas",
+"hours": [
+13,
+24
+],
+"hoursKnown": false,
+"phone": "210 4403818"
+},
+{
+"id": "loukianou",
+"name": "Το Καφενείο στη Λουκιανού",
+"type": "food",
+"area": "Κολωνάκι",
+"addr": "Λουκιανού 26",
+"price": 24,
+"priceKnown": false,
+"dur": 90,
+"moods": [
+"food",
+"romantic",
+"chill"
+],
+"who": [
+"couple",
+"friends",
+"family"
+],
+"indoor": true,
+"buzz": 2,
+"desc": "Κλασικό του 1987 που ξανάνοιξε το 2025",
+"tip": "Κολοκυθοκεφτέδες και λαχανοντολμάδες. Πολλά πιάτα βγαίνουν και σε μισή μερίδα.",
+"src": "LiFO, Οκτ. 2026",
+"url": "https://www.lifo.gr/tropos-zois/gefsi/s-aytoys-toys-10-neo-kafenedes-rakes-kai-brunch-na-mas-kernas",
+"hours": [
+13,
+24
+],
+"hoursKnown": false,
+"phone": "210 7239600"
+},
+{
+"id": "plyta",
+"name": "Πλυτά",
+"type": "food",
+"area": "Παγκράτι",
+"addr": "Πλατεία Αμβροσίου Πλυτά 1",
+"price": 18,
+"priceKnown": false,
+"dur": 90,
+"moods": [
+"food",
+"social",
+"chill"
+],
+"who": [
+"couple",
+"friends",
+"family"
+],
+"indoor": true,
+"buzz": 2,
+"desc": "Ξυλόφουρνος και ανοιχτός πάγκος",
+"tip": "Ξινοτύρι με μήλα στον ξυλόφουρνο και κατσικάκι με πατάτες.",
+"src": "LiFO, Οκτ. 2026",
+"url": "https://www.lifo.gr/tropos-zois/gefsi/s-aytoys-toys-10-neo-kafenedes-rakes-kai-brunch-na-mas-kernas",
+"hours": [
+12.5,
+24
+],
+"hoursKnown": false,
+"phone": "210 0091318"
+},
+{
+"id": "cherchez",
+"name": "Cherchez la femme",
+"type": "food",
+"area": "Μοναστηράκι",
+"addr": "Μητροπόλεως 46",
+"price": 18,
+"priceKnown": false,
+"dur": 80,
+"moods": [
+"food",
+"romantic",
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": true,
+"buzz": 2,
+"desc": "Νοσταλγικό καφενείο στο κέντρο",
+"tip": "Πίτα με ανθότυρο και καραμελωμένα κρεμμύδια, πολίτικα σουτζουκάκια.",
+"src": "LiFO, Οκτ. 2026",
+"url": "https://www.lifo.gr/tropos-zois/gefsi/s-aytoys-toys-10-neo-kafenedes-rakes-kai-brunch-na-mas-kernas",
+"hours": [
+12.5,
+24
+],
+"hoursKnown": false,
+"phone": "210 3222020"
+},
+{
+"id": "afaia",
+"name": "Αφαία",
+"type": "food",
+"area": "Θησείο",
+"addr": "Αίθρας 1",
+"price": 22,
+"priceKnown": false,
+"dur": 85,
+"moods": [
+"food",
+"chill",
+"romantic"
+],
+"who": [
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 2,
+"desc": "Μινιμαλιστική εκδοχή του παλιού καφενείου",
+"tip": "Μακαρόνια με κιμά και κρέμα πεκορίνο.",
+"src": "LiFO, Οκτ. 2026",
+"url": "https://www.lifo.gr/tropos-zois/gefsi/s-aytoys-toys-10-neo-kafenedes-rakes-kai-brunch-na-mas-kernas",
+"hours": [
+13,
+24
+],
+"hoursKnown": false,
+"phone": "216 8004474"
+},
+{
+"id": "kumagera",
+"name": "Kumagera",
+"type": "sweet",
+"area": "Ομόνοια",
+"addr": "κοντά στην πλατεία Κοτζιά",
+"price": 9,
+"priceKnown": false,
+"dur": 40,
+"moods": [
+"adventure",
+"food",
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 3,
+"desc": "Μικροσκοπικό ιαπωνικό καφέ",
+"tip": "Χειροποίητα mochi, matcha και αλμυρό sando.",
+"src": "Αθηνόραμα, 16/12/2026",
+"url": "https://www.athinorama.gr/restaurants/3082762/3082762-nea-estiatoria-kai-nea-mpar-stin-athina-2026/",
+"hours": [
+10,
+20
+],
+"hoursKnown": false
+},
+{
+"id": "savra",
+"name": "Savra",
+"type": "food",
+"area": "Κυψέλη",
+"addr": "Άνω Κυψέλη",
+"price": 20,
+"priceKnown": false,
+"dur": 85,
+"moods": [
+"food",
+"social",
+"romantic"
+],
+"who": [
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 3,
+"desc": "Μπαρ-τρατορία με μπάρα σαν βράχο",
+"tip": "Πέντε πίτσες και πέντε ζυμαρικά, διάλεξε από ένα και μοιραστείτε.",
+"src": "Αθηνόραμα, 16/12/2026",
+"url": "https://www.athinorama.gr/restaurants/3082762/3082762-nea-estiatoria-kai-nea-mpar-stin-athina-2026/",
+"hours": [
+13,
+24
+],
+"hoursKnown": false
+},
+{
+"id": "cycladic",
+"name": "Μουσείο Κυκλαδικής Τέχνης",
+"type": "culture",
+"area": "Κολωνάκι",
+"addr": "Νεοφύτου Δούκα 4",
+"price": 15,
+"priceKnown": false,
+"dur": 90,
+"moods": [
+"culture",
+"chill",
+"romantic"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": true,
+"buzz": 1,
+"desc": "Κυκλαδικά ειδώλια, αρχαία ελληνική και κυπριακή τέχνη",
+"tip": "Το καφέ και το πωλητήριο δεν θέλουν εισιτήριο. Λόγω εργασιών η είσοδος γίνεται από το Μέγαρο Σταθάτου.",
+"src": "cycladic.gr",
+"url": "https://cycladic.gr/en/page/epikinonia-prosvasi",
+"hours": [
+10,
+17
+],
+"byDay": {
+"4": [
+10,
+20
+],
+"0": [
+11,
+17
+]
+},
+"closed": [
+2
+],
+"hoursKnown": true
+},
+{
+"id": "eam",
+"name": "Εθνικό Αρχαιολογικό Μουσείο",
+"type": "culture",
+"area": "Εξάρχεια",
+"addr": "Πατησίων 44",
+"price": 20,
+"priceKnown": true,
+"dur": 150,
+"moods": [
+"culture"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": true,
+"buzz": 1,
+"desc": "Η μεγαλύτερη συλλογή αρχαίας ελληνικής τέχνης",
+"tip": "Αν θες μόνο τα βασικά, ψάξε τον Μηχανισμό των Αντικυθήρων και τον Ποσειδώνα του Αρτεμισίου. Την Τρίτη ανοίγει στις 13:00.",
+"src": "Athens Tourism",
+"url": "https://www.athenstourism.org/best-museums-in-athens/",
+"hours": [
+9,
+16
+],
+"byDay": {
+"2": [
+13,
+16
+]
+},
+"hoursKnown": false
+},
+{
+"id": "benaki",
+"name": "Μουσείο Μπενάκη Ελληνικού Πολιτισμού",
+"type": "culture",
+"area": "Κολωνάκι",
+"addr": "Κουμπάρη 1",
+"price": 12,
+"priceKnown": false,
+"dur": 120,
+"moods": [
+"culture",
+"romantic"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": true,
+"buzz": 1,
+"desc": "Ελληνική τέχνη και καθημερινή ζωή από την αρχαιότητα ως σήμερα",
+"tip": "Την Πέμπτη το απόγευμα η είσοδος είναι δωρεάν. Το καφέ στην ταράτσα βλέπει τον Εθνικό Κήπο.",
+"src": "Art Visit Guide",
+"url": "https://www.artvisitguide.com/best-museums-athens-2026/",
+"hours": [
+10,
+18
+],
+"hoursKnown": false
+},
+{
+"id": "benakipir",
+"name": "Μπενάκη Πειραιώς 138",
+"type": "culture",
+"area": "Γκάζι",
+"addr": "Πειραιώς 138",
+"price": 10,
+"priceKnown": false,
+"dur": 90,
+"moods": [
+"culture",
+"adventure"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": true,
+"buzz": 2,
+"desc": "Μεγάλες περιοδικές εκθέσεις σύγχρονης τέχνης και design",
+"tip": "Το πρόγραμμα αλλάζει συχνά, οπότε δες τι παίζει πριν πας.",
+"src": "γενική γνώση, θέλει έλεγχο",
+"hours": [
+10,
+18
+],
+"hoursKnown": false
+},
+{
+"id": "goulandris",
+"name": "Ίδρυμα Βασίλη και Ελίζας Γουλανδρή",
+"type": "culture",
+"area": "Παγκράτι",
+"addr": "Ερατοσθένους 13",
+"price": 15,
+"priceKnown": false,
+"dur": 90,
+"moods": [
+"culture",
+"romantic",
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": true,
+"buzz": 2,
+"desc": "Van Gogh, Picasso, Cézanne και Έλληνες ζωγράφοι σε ένα κτίριο",
+"tip": "Έχει καφέ-εστιατόριο μέσα. Τα εισιτήρια βγαίνουν και online.",
+"src": "goulandris.gr",
+"url": "https://goulandris.gr/en/visit/be-athens",
+"phone": "210 7252895",
+"hours": [
+10,
+18
+],
+"hoursKnown": false
+},
+{
+"id": "byzantine",
+"name": "Βυζαντινό και Χριστιανικό Μουσείο",
+"type": "culture",
+"area": "Κολωνάκι",
+"addr": "Βασιλίσσης Σοφίας 22",
+"price": 10,
+"priceKnown": false,
+"dur": 90,
+"moods": [
+"culture",
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": true,
+"buzz": 1,
+"desc": "Εικόνες, ψηφιδωτά και ένας από τους πιο ήσυχους κήπους της πόλης",
+"tip": "Μετά πάρε έναν καφέ στον κήπο του.",
+"src": "Athens Tourism",
+"url": "https://www.athenstourism.org/best-museums-in-athens/",
+"hours": [
+8.5,
+15.5
+],
+"hoursKnown": false
+},
+{
+"id": "pinakothiki",
+"name": "Εθνική Πινακοθήκη",
+"type": "culture",
+"area": "Ιλίσια",
+"addr": "Βασιλέως Κωνσταντίνου 50",
+"price": 15,
+"priceKnown": false,
+"dur": 120,
+"moods": [
+"culture",
+"romantic"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": true,
+"buzz": 1,
+"desc": "Ελληνική ζωγραφική από τον 19ο αιώνα ως σήμερα",
+"tip": "Γύζης, Λύτρας, Τσαρούχης, Εγγονόπουλος. Ξεκίνα από τον τελευταίο όροφο και κατέβαινε.",
+"src": "γενική γνώση, θέλει έλεγχο",
+"hours": [
+10,
+18
+],
+"hoursKnown": false
+},
+{
+"id": "planetario",
+"name": "Ευγενίδειο Πλανητάριο",
+"type": "culture",
+"area": "Παλαιό Φάληρο",
+"addr": "Λεωφόρος Συγγρού 387",
+"price": 8,
+"priceKnown": false,
+"dur": 75,
+"moods": [
+"culture",
+"romantic",
+"adventure"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": true,
+"buzz": 1,
+"desc": "Ψηφιακός θόλος με παραστάσεις για το διάστημα",
+"tip": "Οι παραστάσεις έχουν συγκεκριμένη ώρα. Κλείσε θέση πριν φύγεις.",
+"src": "in.gr",
+"url": "https://www.in.gr/2012/10/23/culture/o-oyranos-twn-arxaiwn-erxetai-sto-psifiako-planitario/",
+"hours": [
+11,
+20
+],
+"hoursKnown": false
+},
+{
+"id": "tainiothiki",
+"name": "Ταινιοθήκη της Ελλάδος",
+"type": "culture",
+"area": "Κεραμεικός",
+"addr": "Ιερά Οδός 48",
+"price": 6,
+"priceKnown": false,
+"dur": 120,
+"moods": [
+"culture",
+"romantic",
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 1,
+"desc": "Σινεμά με αφιερώματα και κλασικές ταινίες",
+"tip": "Δες το πρόγραμμα της ημέρας: οι προβολές έχουν συγκεκριμένη ώρα.",
+"src": "γενική γνώση, θέλει έλεγχο",
+"hours": [
+18,
+23.5
+],
+"hoursKnown": false
+},
+{
+"id": "stegi",
+"name": "Στέγη Ιδρύματος Ωνάση",
+"type": "culture",
+"area": "Νέος Κόσμος",
+"addr": "Λεωφόρος Συγγρού 107",
+"price": 15,
+"priceKnown": false,
+"dur": 120,
+"moods": [
+"culture",
+"adventure",
+"social"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 2,
+"desc": "Παραστάσεις, συναυλίες και εκθέσεις σύγχρονου πολιτισμού",
+"tip": "Το πρόγραμμα αλλάζει κάθε εβδομάδα. Δες τι παίζει απόψε.",
+"src": "γενική γνώση, θέλει έλεγχο",
+"hours": [
+18,
+23
+],
+"hoursKnown": false
+},
+{
+"id": "agora",
+"name": "Αρχαία Αγορά",
+"type": "culture",
+"area": "Θησείο",
+"addr": "Αδριανού 24",
+"price": 20,
+"priceKnown": false,
+"dur": 90,
+"moods": [
+"culture",
+"chill",
+"romantic"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": false,
+"buzz": 1,
+"desc": "Ο Ναός του Ηφαίστου και η Στοά του Αττάλου",
+"tip": "Τον χειμώνα κλείνει νωρίς το απόγευμα. Πήγαινε πρωί.",
+"src": "γενική γνώση, θέλει έλεγχο",
+"hours": [
+8,
+15
+],
+"hoursKnown": false
+},
+{
+"id": "xmasfactory",
+"name": "Christmas Factory στην Τεχνόπολη",
+"type": "walk",
+"area": "Γκάζι",
+"addr": "Πειραιώς 100",
+"price": 5,
+"priceKnown": true,
+"dur": 120,
+"moods": [
+"social",
+"adventure",
+"chill"
+],
+"who": [
+"couple",
+"friends",
+"family"
+],
+"indoor": false,
+"buzz": 3,
+"night": true,
+"desc": "Χριστουγεννιάτικο πάρκο στο παλιό εργοστάσιο γκαζιού",
+"tip": "Εισιτήριο από 5€. Τις γιορτές οι ώρες αλλάζουν κάποιες μέρες.",
+"src": "Greek City Times, 4/12/2026",
+"url": "https://greekcitytimes.com/2026/12/04/athens-christmas-markets-2026/",
+"hours": [
+10,
+22
+],
+"byDay": {
+"5": [
+10,
+23
+],
+"6": [
+10,
+23
+]
+},
+"hoursKnown": false,
+"months": [
+11,
+12,
+1
+],
+"till": "2027-01-06"
+},
+{
+"id": "xmasareos",
+"name": "Χριστουγεννιάτικο χωριό στο Πεδίον του Άρεως",
+"type": "walk",
+"area": "Πεδίον του Άρεως",
+"addr": "Πάρκο Πεδίου του Άρεως",
+"price": 0,
+"priceKnown": true,
+"dur": 75,
+"moods": [
+"chill",
+"romantic",
+"social"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": false,
+"buzz": 3,
+"night": true,
+"desc": "Φωτισμένο χωριό με περίπτερα μέσα στο πάρκο",
+"tip": "Δωρεάν είσοδος. Τις καθημερινές ανοίγει 16:30.",
+"src": "Greek City Times, 4/12/2026",
+"url": "https://greekcitytimes.com/2026/12/04/athens-christmas-markets-2026/",
+"hours": [
+16.5,
+22
+],
+"byDay": {
+"0": [
+10,
+22
+],
+"6": [
+10,
+22
+]
+},
+"hoursKnown": true,
+"months": [
+11,
+12,
+1
+],
+"till": "2027-01-07"
+},
+{
+"id": "icerink",
+"name": "Παγοδρόμιο στο Κανάλι του ΚΠΙΣΝ",
+"type": "move",
+"area": "Καλλιθέα",
+"addr": "Λεωφόρος Συγγρού 364",
+"price": 0,
+"priceKnown": true,
+"dur": 90,
+"moods": [
+"adventure",
+"romantic",
+"social"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": false,
+"buzz": 3,
+"night": true,
+"desc": "Πατινάζ δίπλα στο Κανάλι και τα σιντριβάνια, φέτος με ζωντανή μουσική",
+"tip": "Ελεύθερη είσοδος με σειρά προτεραιότητας. Για κάποιες μέρες κλείνεις θέση. Από 5 ετών.",
+"src": "Discover Greece",
+"url": "https://www.discovergreece.com/el/node/21565",
+"hours": [
+10,
+22
+],
+"hoursKnown": false,
+"months": [
+11,
+12,
+1
+],
+"till": "2027-01-07"
+},
+{
+"id": "snfwall",
+"name": "Τοίχος αναρρίχησης ΚΠΙΣΝ",
+"type": "move",
+"area": "Καλλιθέα",
+"addr": "Λεωφόρος Συγγρού 364",
+"price": 0,
+"priceKnown": true,
+"dur": 60,
+"moods": [
+"adventure"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": false,
+"buzz": 1,
+"book": true,
+"desc": "Τοίχος 9 μέτρων με 620 πιασίματα, δωρεάν",
+"tip": "Είναι δωρεάν όλο τον χρόνο, αλλά θέλει προεγγραφή.",
+"src": "This is Athens",
+"url": "https://www.thisisathens.org/events/snfcc-climbing-wall-2023",
+"hours": [
+10,
+19
+],
+"hoursKnown": false
+},
+{
+"id": "lockhill",
+"name": "Lockhill",
+"type": "play",
+"area": "Μεταξουργείο",
+"addr": "Δεληγιώργη 55-59",
+"price": 32,
+"priceKnown": false,
+"dur": 90,
+"moods": [
+"adventure",
+"social"
+],
+"who": [
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 2,
+"book": true,
+"desc": "Θεατρικά escape rooms με ηθοποιούς, από τα πιο φημισμένα του κόσμου",
+"tip": "Είναι τρομακτικά. Η τιμή κυμαίνεται 24-40€ το άτομο ανάλογα με το δωμάτιο και την ομάδα.",
+"src": "Room Escape Artist, morty.app",
+"url": "https://morty.app/location/lockhill/lockhill-metaxourghio",
+"hours": [
+12,
+24
+],
+"hoursKnown": false
+},
+{
+"id": "paradox",
+"name": "Paradox Project",
+"type": "play",
+"area": "Καλλιθέα",
+"addr": "Χαροκόπου 93",
+"price": 30,
+"priceKnown": false,
+"dur": 180,
+"moods": [
+"adventure",
+"social"
+],
+"who": [
+"friends"
+],
+"indoor": true,
+"buzz": 2,
+"book": true,
+"desc": "Escape house σε νεοκλασικό, με γρίφους έως και τρεις ώρες",
+"tip": "Δεν είναι τρομακτικό, είναι γρίφοι. Μπορείς να κάνεις διάλειμμα στη μέση.",
+"src": "Review the Room, morty.app",
+"url": "https://morty.app/location/paradox-project/kallithea",
+"hours": [
+11,
+23
+],
+"hoursKnown": false
+},
+{
+"id": "playce",
+"name": "PLAyCE Αμπελόκηποι",
+"type": "play",
+"area": "Αμπελόκηποι",
+"addr": "Βασίλη Λογοθετίδη 14",
+"price": 6,
+"priceKnown": false,
+"dur": 150,
+"moods": [
+"social",
+"chill"
+],
+"who": [
+"friends",
+"couple",
+"family"
+],
+"indoor": true,
+"buzz": 2,
+"desc": "Επιτραπέζια καφέ με παιχνιδογνώστες που σου εξηγούν τους κανόνες",
+"tip": "Πες τους πόσοι είστε και τι διάθεση έχετε και σου προτείνουν παιχνίδι. Δοκίμασε τη βάφλα.",
+"src": "Athens Voice",
+"url": "https://www.athensvoice.gr/life/life-in-athens/1004651/playce-to-apoluto-steki-gia-epitrapezia-geuseis-kai-epikes-anametriseis/",
+"hours": [
+10,
+24
+],
+"hoursKnown": false
+},
+{
+"id": "playce2",
+"name": "PLAyCE Πανεπιστήμιο",
+"type": "play",
+"area": "Εξάρχεια",
+"addr": "Ακαδημίας 78",
+"price": 6,
+"priceKnown": false,
+"dur": 150,
+"moods": [
+"social",
+"chill"
+],
+"who": [
+"friends",
+"couple",
+"family"
+],
+"indoor": true,
+"buzz": 2,
+"desc": "Επιτραπέζια καφέ με κατάστημα παιχνιδιών στον ίδιο χώρο",
+"tip": "Αν σου αρέσει κάποιο παιχνίδι, το βρίσκεις στο κατάστημα για δώρο.",
+"src": "Athens Voice",
+"url": "https://www.athensvoice.gr/life/life-in-athens/1004651/playce-to-apoluto-steki-gia-epitrapezia-geuseis-kai-epikes-anametriseis/",
+"hours": [
+10,
+24
+],
+"hoursKnown": false
+},
+{
+"id": "bowling",
+"name": "Metropolitan Bowling",
+"type": "play",
+"area": "Κυψέλη",
+"addr": "28ης Οκτωβρίου 122",
+"price": 5,
+"priceKnown": false,
+"dur": 90,
+"moods": [
+"social",
+"adventure"
+],
+"who": [
+"friends",
+"family",
+"couple"
+],
+"indoor": true,
+"buzz": 1,
+"desc": "Οκτώ διάδρομοι, μπιλιάρδο, πινγκ πονγκ και μπαρ",
+"tip": "Ανοιχτό ως αργά το βράδυ. Μετά τις 18:00 το παιχνίδι κοστίζει περισσότερο.",
+"src": "This is Athens, Wanderlog",
+"url": "https://www.thisisathens.org/fr/place/1579",
+"phone": "210 6746333",
+"hours": [
+11,
+26
+],
+"hoursKnown": false
+},
+{
+"id": "psaropoulos",
+"name": "Κέντρο Μελέτης Νεότερης Κεραμικής",
+"type": "workshop",
+"area": "Κεραμεικός",
+"addr": "Μελιδόνη 4-6",
+"price": 25,
+"priceKnown": false,
+"dur": 120,
+"moods": [
+"culture",
+"adventure",
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": true,
+"buzz": 1,
+"book": true,
+"desc": "Μουσείο κεραμικής με μαθήματα για ενήλικες και παιδιά",
+"tip": "Κάνει καθημερινά μαθήματα και workshops στα αγγλικά. Κάποια ξεκινούν με σύντομη ξενάγηση.",
+"src": "This is Athens",
+"url": "https://www.thisisathens.org/shopping/ceramics-guide-pottery-workshops-learn-create-explore",
+"hours": [
+10,
+18
+],
+"hoursKnown": false
+},
+{
+"id": "agorakyps",
+"name": "Workshops στη Δημοτική Αγορά Κυψέλης",
+"type": "workshop",
+"area": "Κυψέλη",
+"addr": "Φωκίωνος Νέγρη 42",
+"price": 30,
+"priceKnown": false,
+"dur": 120,
+"moods": [
+"adventure",
+"social",
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 2,
+"book": true,
+"desc": "Ακουαρέλα, χαρακτική και ζωγραφική σε tote bags και καπέλα",
+"tip": "Τα workshops γίνονται σε συγκεκριμένες μέρες. Όταν τελειώσεις, κάνε βόλτα στη Φωκίωνος.",
+"src": "travel.gr",
+"url": "https://www.travel.gr/arts_and_culture/5-workshops-stin-athina/",
+"hours": [
+11,
+21
+],
+"hoursKnown": false
+},
+{
+"id": "kaktos",
+"name": "Kaktos Bookbar",
+"type": "coffee",
+"area": "Μοναστηράκι",
+"addr": "Αιόλου 39",
+"price": 6,
+"priceKnown": false,
+"dur": 75,
+"moods": [
+"chill",
+"culture"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 2,
+"desc": "Βιβλιοκαφέ σε νεοκλασικό, με μεγάλη συλλογή αρχαίας γραμματείας",
+"tip": "Έχει πολλά βιβλία στα αγγλικά. Καλό για διάβασμα και λάπτοπ.",
+"src": "This is Athens",
+"url": "https://www.thisisathens.org/cafes-bakeries/best-book-cafes-athens",
+"hours": [
+9,
+22
+],
+"hoursKnown": false
+},
+{
+"id": "adad",
+"name": "Adad Books",
+"type": "barday",
+"area": "Πετράλωνα",
+"addr": "Ανταίου 1",
+"price": 8,
+"priceKnown": false,
+"dur": 75,
+"moods": [
+"chill",
+"culture",
+"romantic"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 2,
+"desc": "Μικρό βιβλιοκαφέ με βιβλία τέχνης, zines και φυσικά κρασιά το βράδυ",
+"tip": "Ήσυχο μέρος για πρώτο ραντεβού με ένα ποτήρι κρασί.",
+"src": "This is Athens",
+"url": "https://www.thisisathens.org/cafes-bakeries/best-book-cafes-athens",
+"hours": [
+10,
+23
+],
+"hoursKnown": false
+},
+{
+"id": "freethinking",
+"name": "Free Thinking Zone",
+"type": "coffee",
+"area": "Εξάρχεια",
+"addr": "Σκουφά 64",
+"price": 5,
+"priceKnown": false,
+"dur": 60,
+"moods": [
+"culture",
+"social",
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 1,
+"desc": "Βιβλιοπωλείο-καφέ με συζητήσεις, workshops και μια γάτα",
+"tip": "Δες αν έχει εκδήλωση το βράδυ που πας.",
+"src": "This is Athens",
+"url": "https://www.thisisathens.org/cafes-bakeries/best-book-cafes-athens",
+"hours": [
+10,
+21
+],
+"hoursKnown": false
+},
+{
+"id": "literature",
+"name": "Literature House",
+"type": "coffee",
+"area": "Κυψέλη",
+"addr": "Ιωάννου Δροσοπούλου 67",
+"price": 5,
+"priceKnown": false,
+"dur": 75,
+"moods": [
+"chill",
+"culture",
+"romantic"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 1,
+"desc": "Βιβλιοκαφέ με αυλή, ταράτσα και υπόγειο με μεταχειρισμένα βιβλία",
+"tip": "Κατέβα στο υπόγειο: τα μεταχειρισμένα βιβλία έχουν καλές τιμές.",
+"src": "This is Athens",
+"url": "https://www.thisisathens.org/cafes-bakeries/best-book-cafes-athens",
+"hours": [
+9,
+22
+],
+"hoursKnown": false
+},
+{
+"id": "zatopek",
+"name": "Zatopek",
+"type": "allday",
+"area": "Καλλιθέα",
+"addr": "Παναγή Τσαλδάρη 209",
+"price": 10,
+"priceKnown": false,
+"dur": 75,
+"moods": [
+"chill",
+"food"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": true,
+"buzz": 1,
+"desc": "Χαλαρό βιβλιοκαφέ κοντά στο Πάρκο Ιλισού, με γάτα και πλήρες μενού",
+"tip": "Ταιριάζει πριν ή μετά από βόλτα στο ΚΠΙΣΝ.",
+"src": "This is Athens",
+"url": "https://www.thisisathens.org/cafes-bakeries/best-book-cafes-athens",
+"hours": [
+9,
+23
+],
+"hoursKnown": false
+},
+{
+"id": "kompre",
+"name": "Κομπραί",
+"type": "coffee",
+"area": "Κολωνάκι",
+"addr": "Διδότου 34",
+"price": 5,
+"priceKnown": false,
+"dur": 60,
+"moods": [
+"chill",
+"culture"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 1,
+"desc": "Βιβλιοκαφέ με ταράτσα, παρουσιάσεις και μονολόγους",
+"tip": "Δες αν έχει εκδήλωση στην ταράτσα.",
+"src": "travel.gr",
+"url": "https://www.travel.gr/experiences/lifestyle/books/8-vivliokafe-tis-athinas-katafygia-gia-t/",
+"phone": "211 7508340",
+"hours": [
+9,
+21
+],
+"hoursKnown": false
+},
+{
+"id": "metaixmio",
+"name": "Πολυχώρος Μεταίχμιο",
+"type": "coffee",
+"area": "Εξάρχεια",
+"addr": "Ιπποκράτους 118",
+"price": 5,
+"priceKnown": false,
+"dur": 60,
+"moods": [
+"chill",
+"culture"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 1,
+"desc": "Βιβλιοπωλείο-καφέ όπου διαβάζεις πριν αγοράσεις",
+"tip": "Πάρε ένα βιβλίο από το ράφι και κάτσε με τον καφέ σου.",
+"src": "travel.gr",
+"url": "https://www.travel.gr/experiences/5-vivliopoleia-stin-athina-opoy-mporeit/",
+"phone": "211 3003500",
+"hours": [
+9,
+21
+],
+"hoursKnown": false
+},
+{
+"id": "dacapo",
+"name": "Da Capo",
+"type": "coffee",
+"area": "Κολωνάκι",
+"addr": "Τσακάλωφ 1",
+"price": 6,
+"priceKnown": false,
+"dur": 60,
+"moods": [
+"chill",
+"social"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": false,
+"buzz": 1,
+"desc": "Το κλασικό καφέ του Κολωνακίου με πεζοδρόμιο για χάζι",
+"tip": "Κάτσε έξω, κάτω από την πράσινη τέντα.",
+"src": "Greek City Times",
+"url": "https://greekcitytimes.com/2019/11/27/kolonakis-classic-cafes/",
+"hours": [
+7,
+22
+],
+"hoursKnown": false
+},
+{
+"id": "filion",
+"name": "Filion",
+"type": "allday",
+"area": "Κολωνάκι",
+"addr": "Σκουφά 34",
+"price": 10,
+"priceKnown": false,
+"dur": 75,
+"moods": [
+"chill",
+"social",
+"culture"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": true,
+"buzz": 1,
+"desc": "Ιστορικό στέκι του Κολωνακίου για καφέ και φαγητό",
+"tip": "Ανοιχτό από το πρωί ως τα μεσάνυχτα κάθε μέρα.",
+"src": "Greek City Times",
+"url": "https://greekcitytimes.com/2019/11/27/kolonakis-classic-cafes/",
+"hours": [
+7,
+24
+],
+"hoursKnown": true
+},
+{
+"id": "retsas",
+"name": "Παλαιοβιβλιοπωλείο Ρέτσα",
+"type": "shop",
+"area": "Μοναστηράκι",
+"addr": "Άστιγγος 6",
+"price": 0,
+"priceKnown": true,
+"dur": 40,
+"moods": [
+"culture",
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 1,
+"desc": "Παλιά βιβλία, περιοδικά και χάρτες δίπλα στο Παζάρι",
+"tip": "Συνδυάζεται με το Παζάρι στην Αβησσυνίας, δύο λεπτά δρόμος.",
+"src": "LiFO",
+"url": "https://www.lifo.gr/node/378027",
+"phone": "210 3251405",
+"hours": [
+10,
+19
+],
+"hoursKnown": false
+},
+{
+"id": "gezerlis",
+"name": "Βιβλιοπωλείο Γκεζερλής",
+"type": "shop",
+"area": "Εξάρχεια",
+"addr": "Θεμιστοκλέους 23-25",
+"price": 0,
+"priceKnown": true,
+"dur": 40,
+"moods": [
+"culture",
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 1,
+"desc": "Μεταχειρισμένα βιβλία για όσους θέλουν να διαβάσουν, όχι να συλλέξουν",
+"tip": "Ρώτα τον ιδιοκτήτη τι διαβάζει τώρα.",
+"src": "LiFO",
+"url": "https://www.lifo.gr/node/378027",
+"phone": "210 3813190",
+"hours": [
+10,
+20
+],
+"hoursKnown": false
+},
+{
+"id": "halfnote",
+"name": "Half Note Jazz Club",
+"type": "music",
+"area": "Μετς",
+"addr": "Τριβωνιανού 17",
+"price": 20,
+"priceKnown": false,
+"dur": 150,
+"moods": [
+"romantic",
+"culture",
+"social"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 2,
+"book": true,
+"desc": "Το πιο ιστορικό τζαζ κλαμπ της Αθήνας, με Έλληνες και ξένους μουσικούς",
+"tip": "Ζωντανή τζαζ από Τρίτη ως Κυριακή. Η είσοδος είναι περίπου 15-25€, ανάλογα με τη θέση.",
+"src": "Athens Tourism, in.gr",
+"url": "https://www.athenstourism.org/athens-live-music-rebetiko-venues/",
+"phone": "210 9213310",
+"hours": [
+21,
+25
+],
+"closed": [
+1
+],
+"hoursKnown": false
+},
+{
+"id": "gazarte",
+"name": "Gazarte",
+"type": "music",
+"area": "Γκάζι",
+"addr": "Βουτάδων 32-34",
+"price": 20,
+"priceKnown": false,
+"dur": 150,
+"moods": [
+"social",
+"romantic",
+"culture"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 2,
+"book": true,
+"desc": "Συναυλίες από Έλληνες τραγουδοποιούς ως διεθνή ονόματα, με μπαρ στην ταράτσα",
+"tip": "Δες ποιος παίζει πριν πας. Έλα λίγο νωρίτερα για ποτό στην ταράτσα.",
+"src": "This is Athens",
+"url": "https://www.thisisathens.org/nightlife/gazarte",
+"phone": "210 3460347",
+"hours": [
+20,
+26
+],
+"hoursKnown": false
+},
+{
+"id": "sixdogs",
+"name": "six d.o.g.s",
+"type": "music",
+"area": "Μοναστηράκι",
+"addr": "Αβραμιώτου 6-8",
+"price": 10,
+"priceKnown": false,
+"dur": 150,
+"moods": [
+"social",
+"adventure",
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 2,
+"desc": "Μπαρ, κήπος και σκηνή για indie και ηλεκτρονική μουσική",
+"tip": "Ο κήπος στο πίσω μέρος είναι το κρυφό του χαρτί. Όταν έχει live, η είσοδος είναι περίπου 5-15€.",
+"src": "This is Athens, Athens Tourism",
+"url": "https://www.thisisathens.org/nightlife/six-dogs",
+"phone": "210 3210510",
+"hours": [
+18,
+27
+],
+"hoursKnown": false
+},
+{
+"id": "fuzz",
+"name": "Fuzz Live Music Club",
+"type": "music",
+"area": "Ταύρος",
+"addr": "Πειραιώς 209",
+"price": 25,
+"priceKnown": false,
+"dur": 150,
+"moods": [
+"adventure",
+"social"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 1,
+"book": true,
+"desc": "Μεγάλη σκηνή για ροκ και μέταλ συναυλίες",
+"tip": "Κάθε συναυλία έχει δικό της εισιτήριο. Δες το πρόγραμμα πριν πας.",
+"src": "Athens Tourism, Songkick",
+"url": "https://www.athenstourism.org/athens-live-music-rebetiko-venues/",
+"hours": [
+20,
+25
+],
+"hoursKnown": false
+},
+{
+"id": "gagarin",
+"name": "Gagarin 205",
+"type": "music",
+"area": "Σεπόλια",
+"addr": "Λιοσίων 205",
+"price": 25,
+"priceKnown": false,
+"dur": 150,
+"moods": [
+"adventure",
+"social"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 1,
+"book": true,
+"desc": "Συναυλιακός χώρος για indie και ροκ",
+"tip": "Κάθε συναυλία έχει δικό της εισιτήριο. Δες το πρόγραμμα πριν πας.",
+"src": "Athens Tourism",
+"url": "https://www.athenstourism.org/athens-live-music-rebetiko-venues/",
+"hours": [
+20,
+25
+],
+"hoursKnown": false
+},
+{
+"id": "klimataria",
+"name": "Κληματαριά",
+"type": "music",
+"area": "Ψυρρή",
+"addr": "Πλατεία Θεάτρου 2",
+"price": 25,
+"priceKnown": false,
+"dur": 150,
+"moods": [
+"food",
+"social",
+"culture"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": true,
+"buzz": 1,
+"desc": "Ιστορική ταβέρνα από το 1927 με ζωντανή ελληνική μουσική",
+"tip": "Η μουσική παίζει Τετάρτη ως Σάββατο το βράδυ. Κλείσε τραπέζι.",
+"src": "Athens Tourism",
+"url": "https://www.athenstourism.org/athens-live-music-rebetiko-venues/",
+"hours": [
+20,
+25
+],
+"closed": [
+0,
+1,
+2
+],
+"hoursKnown": false
+},
+{
+"id": "pipis",
+"name": "Καφενείο του Πίπη",
+"type": "music",
+"area": "Κεραμεικός",
+"addr": "Μεγάλου Αλεξάνδρου 86",
+"price": 20,
+"priceKnown": false,
+"dur": 150,
+"moods": [
+"social",
+"culture",
+"food"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 1,
+"desc": "Μικρό παραδοσιακό καφενείο με ζωντανό ρεμπέτικο",
+"tip": "Το ρεμπέτικο παίζει τα βράδια του Σαββατοκύριακου.",
+"src": "Athens Tourism",
+"url": "https://www.athenstourism.org/athens-live-music-rebetiko-venues/",
+"hours": [
+21,
+26
+],
+"closed": [
+1,
+2,
+3,
+4
+],
+"hoursKnown": false
+},
+{
+"id": "booze",
+"name": "Booze Cooperativa",
+"type": "barday",
+"area": "Ψυρρή",
+"addr": "Κολοκοτρώνη 57",
+"price": 8,
+"priceKnown": false,
+"dur": 120,
+"moods": [
+"social",
+"chill",
+"culture"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 1,
+"desc": "Ιστορικό καφέ-μπαρ από το 1989, με εκθέσεις, παραστάσεις και κλαμπ στον επάνω όροφο",
+"tip": "Έχει μοναστηριακά τραπέζια, σκάκι και χύμα μπίρα. Δες αν έχει συναυλία ή πάρτι.",
+"src": "This is Athens, In Your Pocket",
+"url": "https://www.thisisathens.org/fr/nightlife/booze-cooperativa",
+"phone": "211 4053733",
+"hours": [
+11,
+27
+],
+"hoursKnown": false
+},
+{
+"id": "megaron",
+"name": "Μέγαρο Μουσικής Αθηνών",
+"type": "music",
+"area": "Ιλίσια",
+"addr": "Βασιλίσσης Σοφίας και Κόκκαλη",
+"price": 15,
+"priceKnown": false,
+"dur": 150,
+"moods": [
+"culture",
+"romantic"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": true,
+"buzz": 1,
+"book": true,
+"desc": "Κλασική μουσική, όπερα, μπαλέτο και ρεσιτάλ",
+"tip": "Για κάποια ρεσιτάλ τα εισιτήρια ξεκινούν από 8€. Δες το πρόγραμμα στο megaron.gr.",
+"src": "Athens Tourism",
+"url": "https://www.athenstourism.org/athens-live-music-rebetiko-venues/",
+"hours": [
+19,
+23
+],
+"hoursKnown": false
+},
+{
+"id": "bios",
+"name": "Bios",
+"type": "night",
+"area": "Γκάζι",
+"addr": "Πειραιώς 84",
+"price": 10,
+"priceKnown": false,
+"dur": 180,
+"moods": [
+"adventure",
+"social",
+"culture"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 2,
+"desc": "Πολυχώρος με μπαρ, υπόγειο κλαμπ και ταράτσα, για indie ηλεκτρονική και θεματικά πάρτι",
+"tip": "Δες το πρόγραμμα: κάθε βράδυ έχει άλλο πάρτι.",
+"src": "Athens Tourism, Culture Trip",
+"url": "https://www.athenstourism.org/athens-nightclubs-best-clubs-dj/",
+"hours": [
+21,
+28
+],
+"hoursKnown": false
+},
+{
+"id": "romantso",
+"name": "Romantso",
+"type": "night",
+"area": "Ομόνοια",
+"addr": "Αναξαγόρα 3-5",
+"price": 10,
+"priceKnown": false,
+"dur": 180,
+"moods": [
+"adventure",
+"social"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 1,
+"desc": "Πρώην τυπογραφείο περιοδικού, σήμερα στέκι για πάρτι και συναυλίες",
+"tip": "Δες το πρόγραμμα: τα πάρτι αλλάζουν κάθε εβδομάδα.",
+"src": "This is Athens",
+"url": "https://www.thisisathens.org/nightlife/live-music/live-music-venues",
+"hours": [
+22,
+28
+],
+"hoursKnown": false
+},
+{
+"id": "sodade",
+"name": "Sodade2",
+"type": "night",
+"area": "Γκάζι",
+"addr": "Τριπτολέμου 10",
+"price": 10,
+"priceKnown": false,
+"dur": 180,
+"moods": [
+"social",
+"adventure"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 2,
+"desc": "Από το 2000 ένα από τα πιο αγαπημένα LGBT+ κλαμπ της πόλης",
+"tip": "Ανοίγει μετά τα μεσάνυχτα, από Πέμπτη ως Δευτέρα.",
+"src": "GayOut, 11/2026",
+"url": "https://www.gayout.com/ar/europe/greece/athens/bars?hood=Gazi",
+"hours": [
+24,
+30
+],
+"closed": [
+2,
+3
+],
+"hoursKnown": true
+},
+{
+"id": "shamone",
+"name": "Shamone",
+"type": "night",
+"area": "Γκάζι",
+"addr": "Κωνσταντινουπόλεως 46",
+"price": 10,
+"priceKnown": false,
+"dur": 180,
+"moods": [
+"social",
+"adventure"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 2,
+"desc": "LGBT+ κλαμπ με drag shows και θεματικές βραδιές",
+"tip": "Ανοίγει Παρασκευή και Σάββατο, 22:00 ως 05:00.",
+"src": "GayOut, 11/2026",
+"url": "https://www.gayout.com/ar/europe/greece/athens/bars?hood=Gazi",
+"hours": [
+22,
+29
+],
+"closed": [
+0,
+1,
+2,
+3,
+4
+],
+"hoursKnown": true
+},
+{
+"id": "astor",
+"name": "Άστορ",
+"type": "show",
+"area": "Σύνταγμα",
+"addr": "Σταδίου 28, Στοά Κοραή",
+"price": 9,
+"priceKnown": false,
+"dur": 130,
+"moods": [
+"romantic",
+"chill",
+"culture"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": true,
+"buzz": 1,
+"desc": "Ιστορικό σινεμά μέσα σε στοά, με το όνομα Άστορ από το 1947",
+"tip": "Μετά την ταινία είσαι δυο βήματα από τα μπαρ του Συντάγματος.",
+"src": "travel.gr",
+"url": "https://www.travel.gr/arts_and_culture/atmosfairika-sinema-tis-athinas-poy-m/",
+"hours": [
+17,
+24
+],
+"hoursKnown": false
+},
+{
+"id": "danaos",
+"name": "Δαναός",
+"type": "show",
+"area": "Αμπελόκηποι",
+"addr": "Λεωφόρος Κηφισίας 109",
+"price": 9,
+"priceKnown": false,
+"dur": 130,
+"moods": [
+"romantic",
+"chill",
+"culture"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": true,
+"buzz": 1,
+"desc": "Σινεμά από τη δεκαετία του '70, γνωστό για τις σινεφίλ επιλογές του",
+"tip": "Φιλοξενεί συχνά φεστιβάλ. Δες το πρόγραμμα.",
+"src": "travel.gr, Fever",
+"url": "https://feverup.com/en/athina-ellada/venue/danaos-cinema",
+"hours": [
+17,
+24
+],
+"hoursKnown": false
+},
+{
+"id": "athinaion",
+"name": "Αθήναιον",
+"type": "show",
+"area": "Αμπελόκηποι",
+"addr": "Βασιλίσσης Σοφίας 124",
+"price": 9,
+"priceKnown": false,
+"dur": 130,
+"moods": [
+"romantic",
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": true,
+"buzz": 1,
+"desc": "Σινεμά από το 1960, με δύο αίθουσες, δύο μπαρ και ζωγραφισμένες στο χέρι αφίσες",
+"tip": "Πάρε ποτό στο μπαρ πριν την ταινία.",
+"src": "travel.gr, vrisko.gr",
+"url": "https://www.travel.gr/arts_and_culture/atmosfairika-sinema-tis-athinas-poy-m/",
+"phone": "210 7782122",
+"hours": [
+17,
+24
+],
+"hoursKnown": false
+},
+{
+"id": "trianon",
+"name": "Τριανόν",
+"type": "show",
+"area": "Βικτώρια",
+"addr": "Κοδριγκτώνος 21 και Πατησίων 101",
+"price": 8,
+"priceKnown": false,
+"dur": 130,
+"moods": [
+"romantic",
+"chill",
+"culture"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": true,
+"buzz": 1,
+"desc": "Σινεμά με νέον μαρκίζα από το 1960 και ανακαινισμένες αίθουσες",
+"tip": "Δες τις ώρες των προβολών πριν φύγεις.",
+"src": "travel.gr, vrisko.gr",
+"url": "https://www.travel.gr/arts_and_culture/atmosfairika-sinema-tis-athinas-poy-m/",
+"phone": "210 8222702",
+"hours": [
+17,
+24
+],
+"hoursKnown": false
+},
+{
+"id": "studiostar",
+"name": "Studio New Star Art Cinema",
+"type": "show",
+"area": "Πλατεία Αμερικής",
+"addr": "Σταυροπούλου",
+"price": 8,
+"priceKnown": false,
+"dur": 130,
+"moods": [
+"culture",
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 1,
+"desc": "Arthouse σινεμά με φεστιβάλ, αφιερώματα και θεατρική σκηνή",
+"tip": "Κάνει συχνά αφιερώματα και φεστιβάλ, κάποιες φορές με δωρεάν είσοδο.",
+"src": "travel.gr, To Vima",
+"url": "https://www.travel.gr/arts_and_culture/atmosfairika-sinema-tis-athinas-poy-m/",
+"hours": [
+17,
+24
+],
+"hoursKnown": false
+},
+{
+"id": "aecc",
+"name": "Athens English Comedy Club",
+"type": "show",
+"area": "Γκάζι",
+"addr": "Θέατρο Eliart, Κωνσταντινουπόλεως 127",
+"price": 10,
+"priceKnown": false,
+"dur": 120,
+"moods": [
+"social",
+"adventure"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 2,
+"book": true,
+"desc": "Stand-up στα αγγλικά με κωμικούς από 29 χώρες",
+"tip": "Οι παραστάσεις γίνονται συνήθως Κυριακή βράδυ, όχι κάθε εβδομάδα. Δες το πρόγραμμα πριν κλείσεις.",
+"src": "This is Athens",
+"url": "https://www.thisisathens.org/events/athens-english-comedy-club-eliart-theatre-2025",
+"hours": [
+20.5,
+23
+],
+"closed": [
+1,
+2,
+3,
+4,
+5,
+6
+],
+"hoursKnown": false
+},
+{
+"id": "kidscomedy",
+"name": "Comedy club για παιδιά: Xmas Special",
+"type": "show",
+"area": "Ιλίσια",
+"addr": "Μέγαρο Μουσικής, Αίθουσα Γιάννης Μαρίνος",
+"price": 15,
+"priceKnown": false,
+"dur": 90,
+"moods": [
+"social",
+"culture"
+],
+"who": [
+"family"
+],
+"indoor": true,
+"buzz": 3,
+"book": true,
+"desc": "Stand-up για παιδιά 6 έως 12 ετών και τους γονείς τους",
+"tip": "Παίζεται σε επιλεγμένες ημερομηνίες ως τις 6 Ιανουαρίου. Κλείσε εισιτήρια.",
+"src": "Discover Greece",
+"url": "https://www.discovergreece.com/event/comedy-club-kids-xmas-special",
+"hours": [
+11,
+20
+],
+"hoursKnown": false,
+"months": [
+12,
+1
+],
+"till": "2027-01-06"
+},
+{
+"id": "line",
+"name": "Line",
+"type": "bar",
+"area": "Πετράλωνα",
+"addr": "Αγαθοδαίμονος 37",
+"price": 15,
+"priceKnown": false,
+"dur": 90,
+"moods": [
+"romantic",
+"social",
+"food"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 3,
+"desc": "Το καλύτερο μπαρ της Ευρώπης για το 2026, με δικές του ζυμώσεις, κρασιά και μπίρες",
+"tip": "Είναι στα Κάτω Πετράλωνα, λίγο έξω από το κέντρο. Δοκίμασε τα κρασιά του από φρούτα αντί για σταφύλι.",
+"src": "The World's 50 Best, Greek Reporter",
+"url": "https://www.theworlds50best.com/stories/News/line-athens-europes-50-best-bars-2026.html",
+"phone": "211 7507185",
+"hours": [
+18,
+26
+],
+"hoursKnown": false
+},
+{
+"id": "bifb",
+"name": "The Bar in Front of the Bar",
+"type": "bar",
+"area": "Σύνταγμα",
+"addr": "Πετράκη 1",
+"price": 14,
+"priceKnown": false,
+"dur": 75,
+"moods": [
+"romantic",
+"social"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 3,
+"desc": "Νο2 στα 50 καλύτερα μπαρ της Ευρώπης για το 2026, με κοκτέιλ από ντόπιους παραγωγούς",
+"tip": "Είναι δυο βήματα από την πλατεία Συντάγματος.",
+"src": "The World's 50 Best",
+"url": "https://www.theworlds50best.com/stories/News/line-athens-europes-50-best-bars-2026.html",
+"hours": [
+18,
+26
+],
+"hoursKnown": false
+},
+{
+"id": "barro",
+"name": "Barro Negro",
+"type": "bar",
+"area": "Ψυρρή",
+"addr": "Ιωάννου Παπαρρηγοπούλου 15",
+"price": 13,
+"priceKnown": false,
+"dur": 75,
+"moods": [
+"social",
+"adventure"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 2,
+"desc": "Το πρώτο μπαρ αγαύης στην Ελλάδα, με πάνω από 200 τεκίλες",
+"tip": "Ξεκίνα με μια μαργαρίτα. Το Baba au Rum είναι ένα λεπτό δρόμος.",
+"src": "Greek Reporter, Sheerluxe",
+"url": "https://greekreporter.com/2026/07/28/greece-europe-best-bar-list/",
+"hours": [
+19,
+26
+],
+"hoursKnown": false
+},
+{
+"id": "baba",
+"name": "Baba au Rum",
+"type": "bar",
+"area": "Μοναστηράκι",
+"addr": "Κλειτίου 6",
+"price": 13,
+"priceKnown": false,
+"dur": 75,
+"moods": [
+"social",
+"romantic"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 2,
+"desc": "Από τα πρώτα σύγχρονα κοκτέιλ μπαρ της Αθήνας, με τεράστια συλλογή ρούμι",
+"tip": "Εδώ θα πιεις ένα daiquiri ή ένα mai tai όπως πρέπει.",
+"src": "Difford's Guide, The World's 50 Best",
+"url": "https://www.diffordsguide.com/pubs-and-bars/areas/75/athens",
+"hours": [
+19,
+26
+],
+"hoursKnown": false
+},
+{
+"id": "clumsies",
+"name": "The Clumsies",
+"type": "bar",
+"area": "Ψυρρή",
+"addr": "Πραξιτέλους 30",
+"price": 13,
+"priceKnown": false,
+"dur": 75,
+"moods": [
+"social",
+"romantic"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 1,
+"desc": "Ο πρωτοπόρος της αθηναϊκής σκηνής κοκτέιλ, μέσα στα 50 καλύτερα μπαρ της Ευρώπης",
+"tip": "Ρώτα για το Clumsy Smash, με άνηθο αντί για βασιλικό.",
+"src": "The World's 50 Best, This is Athens",
+"url": "https://www.thisisathens.org/node/154",
+"hours": [
+18,
+26
+],
+"hoursKnown": false
+},
+{
+"id": "aforathens",
+"name": "A for Athens",
+"type": "bar",
+"area": "Μοναστηράκι",
+"addr": "Μιαούλη 2-4",
+"price": 13,
+"priceKnown": false,
+"dur": 75,
+"moods": [
+"romantic",
+"social"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": false,
+"buzz": 2,
+"desc": "Ταράτσα στον 6ο όροφο, απέναντι από την Ακρόπολη",
+"tip": "Πήγαινε λίγο πριν δύσει ο ήλιος. Τον χειμώνα πάρε ζακέτα.",
+"src": "This is Athens, The Rooftop Guide",
+"url": "https://www.thisisathens.org/nightlife/a-for-athens",
+"phone": "210 3244244",
+"hours": [
+17,
+26
+],
+"hoursKnown": false
+},
+{
+"id": "couleur",
+"name": "Couleur Locale",
+"type": "barday",
+"area": "Μοναστηράκι",
+"addr": "Νορμανού 3",
+"price": 12,
+"priceKnown": false,
+"dur": 75,
+"moods": [
+"romantic",
+"chill",
+"social"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": false,
+"buzz": 2,
+"desc": "Ταράτσα με θέα στην Ακρόπολη πάνω από τις στέγες της Πλάκας",
+"tip": "Η είσοδος κρύβεται σε στοά στη Νορμανού, χωρίς ταμπέλα. Ρώτα για το ασανσέρ.",
+"src": "Athens by Locals, Matador",
+"url": "https://athensbylocals.com/rooftop-bars-in-athens/",
+"phone": "216 7004917",
+"hours": [
+10,
+26
+],
+"hoursKnown": false
+},
+{
+"id": "bar360",
+"name": "360 Cocktail Bar",
+"type": "bar",
+"area": "Μοναστηράκι",
+"addr": "Πλατεία Μοναστηρακίου, Ηφαίστου 2",
+"price": 13,
+"priceKnown": false,
+"dur": 75,
+"moods": [
+"romantic",
+"social"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": false,
+"buzz": 1,
+"desc": "Ταράτσα με θέα 360 μοιρών στην πλατεία Μοναστηρακίου και την Ακρόπολη",
+"tip": "Έχει συχνά ουρά. Πήγαινε νωρίς το απόγευμα.",
+"src": "Greek City Times, To Vima",
+"url": "https://www.tovima.com/food/athens-from-above-10-rooftops-with-an-acropolis-view/",
+"hours": [
+10,
+26
+],
+"hoursKnown": false
+},
+{
+"id": "juan",
+"name": "Juan Rodriguez Bar",
+"type": "bar",
+"area": "Ψυρρή",
+"addr": "Παλλάδος 3",
+"price": 12,
+"priceKnown": false,
+"dur": 75,
+"moods": [
+"chill",
+"romantic"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"indoor": true,
+"buzz": 1,
+"desc": "Μπαρ για ουίσκι στου Ψυρρή",
+"tip": "Ζήτα πρόταση από τον bartender.",
+"src": "travel.gr, 1/2026",
+"url": "https://www.travel.gr/en/best-of-en/best-cocktail-bars-in-athens-in-2026/",
+"hours": [
+21,
+29
+],
+"hoursKnown": false
+},
+{
+"id": "kaisariani",
+"name": "Αισθητικό Δάσος και Μονή Καισαριανής",
+"type": "walk",
+"area": "Καισαριανή",
+"addr": "Αισθητικό Δάσος Υμηττού",
+"price": 0,
+"priceKnown": true,
+"dur": 120,
+"moods": [
+"chill",
+"romantic",
+"adventure"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": false,
+"buzz": 1,
+"desc": "Δάσος στον Υμηττό με βυζαντινό μοναστήρι του 11ου-12ου αιώνα, λίγα λεπτά από το κέντρο",
+"tip": "Ακολούθησε το βοτανικό μονοπάτι. Λίγο μετά τη Μονή έχει ξύλινα τραπέζια για πικνίκ.",
+"src": "iefimerida, All Over Greece",
+"url": "https://www.iefimerida.gr/poli/peripatos-sto-dasos-tis-kaisarianis",
+"hours": [
+8,
+17
+],
+"hoursKnown": false
+},
+{
+"id": "rematia",
+"name": "Ρεματιά Χαλανδρίου",
+"type": "walk",
+"area": "Χαλάνδρι",
+"addr": "Ρεματιά Χαλανδρίου",
+"price": 0,
+"priceKnown": true,
+"dur": 75,
+"moods": [
+"chill",
+"adventure"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": false,
+"buzz": 1,
+"desc": "Προστατευόμενο ρέμα με πράσινο και μονοπάτια μέσα στο Χαλάνδρι",
+"tip": "Είναι γνωστό σημείο συνάντησης για όσους έχουν σκύλο. Μετά κατέβα για φαγητό στην πλατεία Χαλανδρίου.",
+"src": "travel.gr",
+"url": "https://www.travel.gr/experiences/chalandri-mia-synoikia-poy-ta-echei-ola-s/",
+"hours": [
+8,
+18
+],
+"hoursKnown": false
+},
+{
+"id": "alsosnsm",
+"name": "Άλσος Νέας Σμύρνης",
+"type": "walk",
+"area": "Νέα Σμύρνη",
+"addr": "Άλσος Νέας Σμύρνης",
+"price": 0,
+"priceKnown": true,
+"dur": 60,
+"moods": [
+"chill",
+"romantic"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": false,
+"buzz": 1,
+"desc": "Από τους πιο οργανωμένους χώρους πρασίνου της Αθήνας",
+"tip": "Καλό για χαλαρό περπάτημα ή τρέξιμο.",
+"src": "Athens Voice",
+"url": "https://www.athensvoice.gr/life/life-in-athens/806772/oi-6-kaluteres-diadromes-gia-treximo-sta-notia-proastia/",
+"hours": [
+7,
+20
+],
+"hoursKnown": false
+},
+{
+"id": "alsosnf",
+"name": "Άλσος Νέας Φιλαδέλφειας",
+"type": "walk",
+"area": "Νέα Φιλαδέλφεια",
+"addr": "Άλσος Νέας Φιλαδέλφειας",
+"price": 0,
+"priceKnown": true,
+"dur": 75,
+"moods": [
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": false,
+"buzz": 1,
+"desc": "Περίπου 400 στρέμματα πράσινο για βόλτα",
+"tip": "Ταιριάζει για βόλτα με σκύλο ή παιδιά.",
+"src": "travel.gr",
+"url": "https://www.travel.gr/experiences/activities/ta-pio-omorfa-simeia-tis-athinas-gia-vol/",
+"hours": [
+7,
+20
+],
+"hoursKnown": false
+},
+{
+"id": "baroutadiko",
+"name": "Άλσος Αιγάλεω «Μπαρουτάδικο»",
+"type": "walk",
+"area": "Αιγάλεω",
+"addr": "Ιερά Οδός, κοντά στη Θηβών",
+"price": 0,
+"priceKnown": true,
+"dur": 60,
+"moods": [
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": false,
+"buzz": 1,
+"desc": "Μεγάλο άλσος στην Ιερά Οδό για βόλτα",
+"tip": "Καλό για βόλτα με σκύλο.",
+"src": "travel.gr",
+"url": "https://www.travel.gr/experiences/activities/ta-pio-omorfa-simeia-tis-athinas-gia-vol/",
+"hours": [
+7,
+19
+],
+"hoursKnown": false
+},
+{
+"id": "kifisiawalk",
+"name": "Βόλτα στην Κηφισιά και το Άλσος",
+"type": "walk",
+"area": "Κηφισιά",
+"addr": "Άλσος Κηφισιάς",
+"price": 0,
+"priceKnown": true,
+"dur": 90,
+"moods": [
+"chill",
+"romantic",
+"culture"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": false,
+"buzz": 1,
+"desc": "Σκιεροί δρόμοι, παλιά αρχοντικά και το Άλσος του 1901",
+"tip": "Το Άλσος είναι δίπλα στον σταθμό του ΗΣΑΠ.",
+"src": "travel.gr",
+"url": "https://www.travel.gr/experiences/volta-stin-kifisia-mia-monadiki-empei/",
+"hours": [
+8,
+20
+],
+"hoursKnown": false
+},
+{
+"id": "vouliagmeni",
+"name": "Λίμνη Βουλιαγμένης",
+"type": "move",
+"area": "Βουλιαγμένη",
+"addr": "Λίμνη Βουλιαγμένης",
+"price": 17,
+"priceKnown": false,
+"dur": 150,
+"moods": [
+"chill",
+"romantic"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": false,
+"buzz": 1,
+"desc": "Λίμνη με τιρκουάζ νερά ανάμεσα σε ασβεστολιθικούς βράχους, με καφέ και εστιατόριο",
+"tip": "Το 2025 η είσοδος ήταν 17€ τις καθημερινές και 19€ το Σαββατοκύριακο. Έλεγξε τη φετινή τιμή.",
+"src": "NouPou",
+"url": "https://www.noupou.gr/en/?p=492285",
+"hours": [
+8,
+17
+],
+"hoursKnown": false
+},
+{
+"id": "glyfadawalk",
+"name": "Βόλτα στη μαρίνα και το κέντρο της Γλυφάδας",
+"type": "walk",
+"area": "Γλυφάδα",
+"addr": "Μαρίνα Γλυφάδας",
+"price": 0,
+"priceKnown": true,
+"dur": 90,
+"moods": [
+"chill",
+"social",
+"romantic"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": false,
+"buzz": 1,
+"desc": "Περπάτημα στη μαρίνα και στους εμπορικούς δρόμους της Γλυφάδας",
+"tip": "Συνδυάζεται με καφέ στη μαρίνα.",
+"src": "γενική γνώση, θέλει έλεγχο",
+"hours": [
+9,
+22
+],
+"hoursKnown": false
+},
+{
+"id": "pasalimani",
+"name": "Βόλτα στο Πασαλιμάνι",
+"type": "walk",
+"area": "Πασαλιμάνι",
+"addr": "Μαρίνα Ζέας",
+"price": 0,
+"priceKnown": true,
+"dur": 60,
+"moods": [
+"chill",
+"romantic"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": false,
+"buzz": 1,
+"desc": "Γύρος της μαρίνας με τα σκάφη, ανάμεσα σε καφέ και ψαροταβέρνες",
+"tip": "Από εδώ ανεβαίνεις με τα πόδια στην Καστέλλα.",
+"src": "γενική γνώση, θέλει έλεγχο",
+"hours": [
+8,
+23
+],
+"hoursKnown": false
+},
+{
+"id": "ohmama",
+"name": "Oh Mama",
+"type": "allday",
+"area": "Γλυφάδα",
+"addr": "Κύπρου 48",
+"price": 14,
+"dur": 75,
+"moods": [
+"chill",
+"food"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"desc": "All-day brunch σε σπίτι με αυλή",
+"tip": "Δοκίμασε pancakes ή ομελέτα.",
+"src": "iefimerida, 12/2026",
+"url": "https://www.iefimerida.gr/poli/brunch-fagito-poto-exodos-glyfada",
+"hours": [
+9,
+18
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 1
+},
+{
+"id": "antheon",
+"name": "Ανθέων Πίτες",
+"type": "sweet",
+"area": "Γλυφάδα",
+"addr": "Ανθέων 24",
+"price": 5,
+"dur": 30,
+"moods": [
+"food",
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"desc": "Πιτάδικο χωρίς ταμπέλα με ουρές το πρωί",
+"tip": "Πάρε τυρόπιτα, κιμαδόπιτα ή πιπερόπιτα. Πήγαινε νωρίς.",
+"src": "iefimerida, 12/2026",
+"url": "https://www.iefimerida.gr/poli/brunch-fagito-poto-exodos-glyfada",
+"hours": [
+7,
+14
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 1
+},
+{
+"id": "giouvetsakia",
+"name": "Γιουβετσάκια",
+"type": "food",
+"area": "Γλυφάδα",
+"addr": "Μωρέως 45 και Ιθώμης 20",
+"price": 18,
+"dur": 90,
+"moods": [
+"food",
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"desc": "Σπιτική ελληνική κουζίνα με μενού που αλλάζει με την εποχή",
+"tip": "Δοκίμασε λαχανοντολμάδες, φασολάδα ή κεφτεδάκια.",
+"src": "iefimerida, 12/2026",
+"url": "https://www.iefimerida.gr/poli/brunch-fagito-poto-exodos-glyfada",
+"hours": [
+12.5,
+23
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 1
+},
+{
+"id": "pasifai",
+"name": "Πασιφάη",
+"type": "food",
+"area": "Γλυφάδα",
+"addr": "Λαζαράκη 63",
+"price": 22,
+"dur": 90,
+"moods": [
+"food",
+"social"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"desc": "Κρητική κουζίνα από ιδιοκτήτες από τα Χανιά",
+"tip": "Δοκίμασε σαλιγκάρια ή κατσίκι με στάκα.",
+"src": "iefimerida, 12/2026",
+"url": "https://www.iefimerida.gr/poli/brunch-fagito-poto-exodos-glyfada",
+"hours": [
+13,
+24
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 1
+},
+{
+"id": "peccati",
+"name": "Peccati di Gola",
+"type": "food",
+"area": "Γλυφάδα",
+"addr": "Λαζαράκη 28",
+"price": 16,
+"dur": 75,
+"moods": [
+"food",
+"romantic"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"desc": "Ιταλική τρατορία με ναπολιτάνικη πίτσα",
+"tip": "Πάρε μαργαρίτα ή πικάντικη diavola.",
+"src": "iefimerida, 12/2026",
+"url": "https://www.iefimerida.gr/poli/brunch-fagito-poto-exodos-glyfada",
+"hours": [
+13,
+24
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 1
+},
+{
+"id": "georges",
+"name": "George's Steak House, Μπιφτεκούπολη",
+"type": "food",
+"area": "Γλυφάδα",
+"addr": "Κωνσταντινουπόλεως 4-6",
+"price": 15,
+"dur": 75,
+"moods": [
+"food",
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"desc": "Οικογενειακό ψητοπωλείο με ιστορία σχεδόν 70 χρόνων",
+"tip": "Πάρε μπιφτέκια σχάρας με πατάτες και σαλάτα.",
+"src": "iefimerida, 12/2026",
+"url": "https://www.iefimerida.gr/poli/brunch-fagito-poto-exodos-glyfada",
+"hours": [
+12.5,
+24
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 1
+},
+{
+"id": "mosaiko",
+"name": "Mosaiko",
+"type": "barday",
+"area": "Γλυφάδα",
+"addr": "Λαοδίκης 30",
+"price": 11,
+"dur": 75,
+"moods": [
+"social",
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"desc": "Μικρό μπαρ ανοιχτό από το πρωί ως αργά",
+"tip": "Δοκίμασε Paloma ή Old Fashioned, με πίτσα.",
+"src": "iefimerida, 12/2026",
+"url": "https://www.iefimerida.gr/poli/brunch-fagito-poto-exodos-glyfada",
+"hours": [
+9,
+26
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 1
+},
+{
+"id": "topan",
+"name": "Topan",
+"type": "bar",
+"area": "Γλυφάδα",
+"addr": "Σάββα Λαζαρίδη 2",
+"price": 11,
+"dur": 75,
+"moods": [
+"social",
+"romantic"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"desc": "Κοκτέιλ μπαρ που άνοιξε το 2023",
+"tip": "Πήγαινε για κλασικά κοκτέιλ, όπως Negroni ή Mojito.",
+"src": "iefimerida, 12/2026",
+"url": "https://www.iefimerida.gr/poli/brunch-fagito-poto-exodos-glyfada",
+"hours": [
+19,
+26
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 1
+},
+{
+"id": "molly",
+"name": "Molly Mallon's",
+"type": "bar",
+"area": "Γλυφάδα",
+"addr": "Γιαννιτσοπούλου 8",
+"price": 14,
+"dur": 90,
+"moods": [
+"social",
+"food"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"desc": "Ιρλανδέζικη παμπ με φαγητό",
+"tip": "Fish and chips ή shepherd's pie με μια μπίρα.",
+"src": "iefimerida, 12/2026",
+"url": "https://www.iefimerida.gr/poli/brunch-fagito-poto-exodos-glyfada",
+"hours": [
+12,
+26
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 1
+},
+{
+"id": "dourampeis",
+"name": "Δουράμπεης",
+"type": "food",
+"area": "Καστέλλα",
+"addr": "Ακτή Δηλαβέρη 29",
+"price": 70,
+"dur": 105,
+"moods": [
+"food",
+"romantic"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"buzz": 1,
+"book": true,
+"desc": "Από τα πιο φημισμένα ψαροφαγάδικα της Αθήνας, με ψάρι στα κάρβουνα",
+"tip": "Πάρε ψάρι σχάρας και πράσινη σαλάτα. Είναι ακριβό.",
+"src": "travel.gr",
+"url": "https://www.travel.gr/food_and_drink/food-culture/poy-trome-ston-peiraia-10-dieythynseis-a/",
+"phone": "210 4122092",
+"hours": [
+13,
+24
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true
+},
+{
+"id": "piscis",
+"name": "Piscis",
+"type": "food",
+"area": "Καστέλλα",
+"addr": "Μικρολίμανο, Ακτή Κουμουνδούρου 30",
+"price": 35,
+"dur": 90,
+"moods": [
+"food",
+"romantic",
+"social"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"desc": "Μοντέρνα θαλασσινά πάνω στο Μικρολίμανο, πιο προσιτό από τα διπλανά",
+"tip": "Δοκίμασε το ελληνικό ceviche ή τα tacos με μπακαλιάρο.",
+"src": "travel.gr",
+"url": "https://www.travel.gr/food_and_drink/food-culture/poy-trome-ston-peiraia-10-dieythynseis-a/",
+"indoor": false,
+"hours": [
+13,
+24
+],
+"priceKnown": false,
+"hoursKnown": false,
+"buzz": 1
+},
+{
+"id": "varoulko",
+"name": "Varoulko Seaside",
+"type": "food",
+"area": "Καστέλλα",
+"addr": "Μικρολίμανο, Ακτή Κουμουνδούρου 52-54",
+"price": 90,
+"dur": 120,
+"moods": [
+"food",
+"romantic"
+],
+"who": [
+"couple",
+"friends",
+"solo"
+],
+"book": true,
+"desc": "Δημιουργικά θαλασσινά με αστέρι Michelin",
+"tip": "Κλείσε τραπέζι. Δοκίμασε το ριζότο με σουπιά και μελάνι.",
+"src": "travel.gr",
+"url": "https://www.travel.gr/food_and_drink/food-culture/poy-trome-ston-peiraia-10-dieythynseis-a/",
+"hours": [
+13,
+24
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 1
+},
+{
+"id": "margaro",
+"name": "Μαργαρώ",
+"type": "food",
+"area": "Πειραιάς",
+"addr": "Λεωφόρος Χατζηκυριακού 126",
+"price": 30,
+"dur": 75,
+"moods": [
+"food",
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"desc": "Τηγανητά θαλασσινά με πολύ μικρό μενού",
+"tip": "Πάρε γαρίδες και μαρίδα.",
+"src": "travel.gr",
+"url": "https://www.travel.gr/food_and_drink/food-culture/poy-trome-ston-peiraia-10-dieythynseis-a/",
+"hours": [
+12.5,
+23
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 1
+},
+{
+"id": "eidikon",
+"name": "Το Ειδικόν",
+"type": "food",
+"area": "Πειραιάς",
+"addr": "Ψαρών 38 και Σαλαμίνος, Ταμπούρια",
+"price": 15,
+"dur": 75,
+"moods": [
+"food",
+"social"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"desc": "Παραδοσιακή ταβέρνα για μπακαλιάρο από το 1920",
+"tip": "Κεφτέδες, φάβα και ρετσίνα από το βαρέλι.",
+"src": "travel.gr",
+"url": "https://www.travel.gr/food_and_drink/food-culture/poy-trome-ston-peiraia-10-dieythynseis-a/",
+"hours": [
+12,
+23
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 1
+},
+{
+"id": "yperokeanion",
+"name": "Το Υπερωκεάνειον",
+"type": "food",
+"area": "Πειραιάς",
+"addr": "Μαρίας Χατζηκυριακού 48",
+"price": 25,
+"dur": 90,
+"moods": [
+"food",
+"social"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"desc": "Ουζερί με φρέσκο ψάρι, στολισμένο σαν υπερωκεάνιο",
+"tip": "Δοκίμασε γαριδομακαρονάδα και χταποδάκι σχάρας.",
+"src": "travel.gr",
+"url": "https://www.travel.gr/food_and_drink/food-culture/poy-trome-ston-peiraia-10-dieythynseis-a/",
+"hours": [
+12.5,
+24
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 1
+},
+{
+"id": "theathalassa",
+"name": "Θέα Θάλασσα",
+"type": "food",
+"area": "Πειραιάς",
+"addr": "Πειραϊκή, Ακτή Θεμιστοκλέους 344",
+"price": 35,
+"dur": 90,
+"moods": [
+"food",
+"romantic"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": false,
+"desc": "Θαλασσινά από τα καΐκια, με τραπέζια δίπλα στο νερό",
+"tip": "Χταπόδι σχάρας ή μακαρονάδα με bisque αστακού.",
+"src": "travel.gr",
+"url": "https://www.travel.gr/food_and_drink/food-culture/poy-trome-ston-peiraia-10-dieythynseis-a/",
+"hours": [
+12.5,
+24
+],
+"priceKnown": false,
+"hoursKnown": false,
+"buzz": 1
+},
+{
+"id": "kitschen",
+"name": "Kitschen",
+"type": "food",
+"area": "Πειραιάς",
+"addr": "Κανάρη 5",
+"price": 35,
+"dur": 90,
+"moods": [
+"food",
+"adventure"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"book": true,
+"desc": "Ασιατικά μικρά πιάτα και dim sum με ελληνικά υλικά",
+"tip": "Δοκίμασε σούσι με ελληνικό ψάρι. Καλό είναι να κλείσεις.",
+"src": "travel.gr",
+"url": "https://www.travel.gr/food_and_drink/food-culture/poy-trome-ston-peiraia-10-dieythynseis-a/",
+"hours": [
+19,
+24
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 1
+},
+{
+"id": "nostos",
+"name": "Nostos Meze",
+"type": "food",
+"area": "Νέα Σμύρνη",
+"addr": "Αγίας Φωτεινής 19",
+"price": 20,
+"dur": 90,
+"moods": [
+"food",
+"social"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"desc": "Μοντέρνο μεζεδοπωλείο με παραδοσιακές γεύσεις",
+"tip": "Κοντοσούβλι κοτόπουλο και κεφτέδες με σάλτσα. Το Σάββατο βράδυ έχει ζωντανή μουσική.",
+"src": "NouPou, e-restaurants",
+"url": "https://www.e-restaurants.gr/en/estiatorio/nostos-meze-nea-smyrni-athina",
+"hours": [
+13,
+24
+],
+"closed": [
+1
+],
+"hoursKnown": true,
+"priceKnown": false,
+"indoor": true,
+"buzz": 1
+},
+{
+"id": "popolo",
+"name": "Popolo",
+"type": "allday",
+"area": "Νέα Σμύρνη",
+"addr": "Κρυφή αυλή κοντά στην πλατεία",
+"price": 14,
+"dur": 75,
+"moods": [
+"chill",
+"food",
+"romantic"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"desc": "Ηλιόλουστη αυλή τη μέρα, κρασί και πίτσα το βράδυ",
+"tip": "Το πρωί τάρτα πράσου με καφέ, το βράδυ spritz και πίτσα.",
+"src": "NouPou",
+"url": "https://www.noupou.gr/en/?p=502830",
+"hours": [
+9,
+24
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 1
+},
+{
+"id": "karolos",
+"name": "Karolos",
+"type": "barday",
+"area": "Νέα Σμύρνη",
+"addr": "Σε στοά της Ομήρου",
+"price": 10,
+"dur": 75,
+"moods": [
+"social",
+"romantic"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"desc": "Κρασομπάρ με ελληνικά κρασιά, κρυμμένο σε στοά",
+"tip": "Ζήτα πρόταση για ελληνικό κρασί σε ποτήρι.",
+"src": "NouPou",
+"url": "https://www.noupou.gr/en/?p=502830",
+"hours": [
+18,
+26
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 1
+},
+{
+"id": "epitokio",
+"name": "Επιτόκιο",
+"type": "bar",
+"area": "Νέα Σμύρνη",
+"addr": "Νέα Σμύρνη",
+"price": 9,
+"dur": 75,
+"moods": [
+"social",
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"desc": "Θρυλικό μπαρ για κλασικό ροκ, με τραπέζια στο πεζοδρόμιο",
+"tip": "Ταιριάζει για μπίρα μετά το φαγητό.",
+"src": "NouPou",
+"url": "https://www.noupou.gr/en/?p=502830",
+"hours": [
+19,
+27
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 1
+},
+{
+"id": "sweetcorner",
+"name": "Sweet Corner",
+"type": "sweet",
+"area": "Νέα Σμύρνη",
+"addr": "Πάροδος της Ομήρου",
+"price": 6,
+"dur": 30,
+"moods": [
+"food",
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"desc": "Ζαχαροπλαστείο με χρόνια στη γειτονιά",
+"tip": "Δοκίμασε τα σμυρναίικα κουλουράκια ή το τσουρέκι με μαστίχα.",
+"src": "NouPou",
+"url": "https://www.noupou.gr/en/?p=502830",
+"hours": [
+8,
+22
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 1
+},
+{
+"id": "vrasto",
+"name": "Το Βραστό",
+"type": "food",
+"area": "Χαλάνδρι",
+"addr": "Ρόδων 3",
+"price": 18,
+"dur": 90,
+"moods": [
+"food",
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"desc": "Οικογενειακή ταβέρνα με πάνω από 50 χρόνια ζωής",
+"tip": "Πάρε βραστό και πίτες με χειροποίητο φύλλο.",
+"src": "travel.gr, 2021, θέλει έλεγχο",
+"url": "https://www.travel.gr/food_and_drink/9-dieythynseis-gia-nostimi-kaloperasi-s/",
+"phone": "210 6813776",
+"hours": [
+12.5,
+23.5
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 1
+},
+{
+"id": "bebeka",
+"name": "Μπεμπέκα",
+"type": "food",
+"area": "Χαλάνδρι",
+"addr": "Διονύσου 16",
+"price": 20,
+"dur": 90,
+"moods": [
+"food",
+"social"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"desc": "Μοντέρνα ταβέρνα με μεγάλη αυλή",
+"tip": "Κολοκυθάκια στικς ή κόκορας κρασάτος με χυλοπίτες.",
+"src": "travel.gr, 2021, θέλει έλεγχο",
+"url": "https://www.travel.gr/food_and_drink/9-dieythynseis-gia-nostimi-kaloperasi-s/",
+"phone": "210 6854880",
+"hours": [
+13,
+24
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 1
+},
+{
+"id": "botrinis",
+"name": "Botrini's",
+"type": "food",
+"area": "Χαλάνδρι",
+"addr": "Βασιλέως Γεωργίου Β΄ 24Β",
+"price": 90,
+"dur": 150,
+"moods": [
+"food",
+"romantic"
+],
+"who": [
+"couple",
+"friends",
+"solo"
+],
+"book": true,
+"desc": "Εστιατόριο με αστέρι Michelin του Έκτορα Μποτρίνι, σε αυλή σπιτιού",
+"tip": "Κλείσε τραπέζι και πήγαινε για το μενού γευσιγνωσίας.",
+"src": "OpenTable, Protothema 11/2026",
+"url": "https://www.thisisathens.org/restaurants/botrinis",
+"phone": "210 6857323",
+"hours": [
+19,
+24
+],
+"closed": [
+0,
+1
+],
+"priceKnown": false,
+"hoursKnown": true,
+"indoor": true,
+"buzz": 1
+},
+{
+"id": "alsosper",
+"name": "Άλσος Περιστερίου",
+"type": "walk",
+"area": "Περιστέρι",
+"addr": "Άλσος Περιστερίου",
+"price": 0,
+"priceKnown": true,
+"dur": 60,
+"moods": [
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": false,
+"desc": "Περίπου 60 στρέμματα για βόλτα και πικνίκ",
+"tip": "Φιλοξενεί συχνά πολιτιστικές εκδηλώσεις.",
+"src": "travel.gr",
+"url": "https://www.travel.gr/experiences/peristeri-i-kardia-tis-dytikis-athinas/",
+"hours": [
+7,
+20
+],
+"hoursKnown": false,
+"buzz": 1
+},
+{
+"id": "parkoper",
+"name": "Πάρκο με τα σιντριβάνια στο Περιστέρι",
+"type": "walk",
+"area": "Περιστέρι",
+"addr": "Ανάμεσα στους σταθμούς Αγ. Αντώνιος και Περιστέρι",
+"price": 0,
+"priceKnown": true,
+"dur": 45,
+"moods": [
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": false,
+"desc": "Πάρκο του 2017 με δύο μεγάλα σιντριβάνια, παιδική χαρά και τις εννιά Μούσες",
+"tip": "Ταιριάζει με παιδιά.",
+"src": "travel.gr",
+"url": "https://www.travel.gr/experiences/peristeri-i-kardia-tis-dytikis-athinas/",
+"hours": [
+7,
+21
+],
+"hoursKnown": false,
+"buzz": 1
+},
+{
+"id": "pezoper",
+"name": "Πεζόδρομος Εθνικής Αντιστάσεως",
+"type": "shop",
+"area": "Περιστέρι",
+"addr": "Εθνικής Αντιστάσεως",
+"price": 0,
+"priceKnown": true,
+"dur": 60,
+"moods": [
+"social",
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"indoor": false,
+"desc": "Εμπορικός πεζόδρομος με τα πάντα, από μπιζού ως επώνυμα",
+"tip": "Η οδός Βεάκη δίπλα έχει μπαρ για μετά.",
+"src": "travel.gr",
+"url": "https://www.travel.gr/experiences/peristeri-i-kardia-tis-dytikis-athinas/",
+"hours": [
+9,
+21
+],
+"closed": [
+0
+],
+"hoursKnown": false,
+"buzz": 1
+},
+{
+"id": "pasteria",
+"name": "La Pasteria Μπουρνάζι",
+"type": "food",
+"area": "Μπουρνάζι",
+"addr": "Πλατεία Μπουρναζίου",
+"price": 18,
+"dur": 75,
+"moods": [
+"food",
+"romantic"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"desc": "Ιταλικό εστιατόριο με ζύμη πίτσας 72 ωρών",
+"tip": "Καρμπονάρα ή linguine με αυγοτάραχο, και τιραμισού.",
+"src": "travel.gr",
+"url": "https://www.travel.gr/experiences/peristeri-i-kardia-tis-dytikis-athinas/",
+"hours": [
+13,
+24
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 1
+},
+{
+"id": "rakotheories",
+"name": "Ρακοθεωρίες",
+"type": "food",
+"area": "Αιγάλεω",
+"addr": "Αγίας Λαύρας 9",
+"price": 14,
+"dur": 90,
+"moods": [
+"food",
+"social"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"desc": "Φοιτητικό μεζεδοπωλείο στην ίδια θέση από το 1951, δίπλα στο μετρό",
+"tip": "Το μεσημέρι ρώτα για το σπιτικό πιάτο της ημέρας.",
+"src": "LiFO, θέλει έλεγχο",
+"url": "https://www.lifo.gr/node/96632",
+"phone": "210 5902290",
+"hours": [
+12.5,
+24
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 1,
+"gone": "Δεν βρέθηκε πρόσφατη αναφορά"
+},
+{
+"id": "feelings",
+"name": "Feelings",
+"type": "allday",
+"area": "Κουκάκι",
+"addr": "Αναστασίου Ζίννη 34",
+"price": 16,
+"dur": 75,
+"moods": [
+"chill",
+"food"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"desc": "Brunch με τηγανητό κοτόπουλο, kimchi και βάφλα",
+"tip": "Δοκίμασε το καραμελωμένο κοτόπουλο με βάφλα ή αυγά σε φρέσκο ψωμί.",
+"src": "travel.gr, 10/2026",
+"url": "https://www.travel.gr/en/best-of-en/best-brunch-spots-athens-2027/",
+"hours": [
+9,
+17
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "usurum",
+"name": "Usurum Brunch & Cocktails",
+"type": "allday",
+"area": "Ψυρρή",
+"addr": "Λεπενιώτου 19",
+"price": 15,
+"dur": 75,
+"moods": [
+"chill",
+"food",
+"social"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"desc": "Brunch από νωρίς το πρωί και κοκτέιλ ως το απόγευμα",
+"tip": "Eggs Benedict, shakshuka ή pancakes με μύρτιλα.",
+"src": "travel.gr, 10/2026",
+"url": "https://www.travel.gr/en/best-of-en/best-brunch-spots-athens-2027/",
+"hours": [
+7.5,
+18
+],
+"byDay": {
+"0": [
+7.5,
+19
+],
+"6": [
+7.5,
+19
+]
+},
+"hoursKnown": true,
+"priceKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "brunchers",
+"name": "The Brunchers",
+"type": "allday",
+"area": "Μοναστηράκι",
+"addr": "Αγίας Θέκλας 5",
+"price": 13,
+"dur": 60,
+"moods": [
+"food",
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"desc": "Brunch με μπουγάτσα Θεσσαλονίκης και pancakes",
+"tip": "Δοκίμασε το τσουρέκι με χοιρινό Μυκόνου και γραβιέρα.",
+"src": "travel.gr, 10/2026",
+"url": "https://www.travel.gr/en/best-of-en/best-brunch-spots-athens-2027/",
+"hours": [
+8,
+16
+],
+"byDay": {
+"0": [
+8,
+18
+],
+"6": [
+8,
+18
+]
+},
+"hoursKnown": true,
+"priceKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "loco",
+"name": "This is Loco",
+"type": "allday",
+"area": "Κουκάκι",
+"addr": "Φαλήρου 47",
+"price": 13,
+"dur": 60,
+"moods": [
+"food",
+"social"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"desc": "Μεξικάνικο brunch με burrito και quesadillas",
+"tip": "Breakfast burrito ή τα «Snickers» pancakes.",
+"src": "travel.gr, 10/2026",
+"url": "https://www.travel.gr/en/best-of-en/best-brunch-spots-athens-2027/",
+"hours": [
+8,
+16
+],
+"byDay": {
+"0": [
+8,
+17
+],
+"6": [
+8,
+17
+]
+},
+"hoursKnown": true,
+"priceKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "akra",
+"name": "Akra",
+"type": "allday",
+"area": "Παγκράτι",
+"addr": "Αμύντα 12",
+"price": 16,
+"dur": 75,
+"moods": [
+"food",
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"desc": "Πρωινό με χορτόπιτα στα κάρβουνα",
+"tip": "Χορτόπιτα με μελάτο αυγό ή ομελέτα μανιταριών με ελληνική τρούφα. Κλειστό τη Δευτέρα για πρωινό.",
+"src": "travel.gr, 10/2026",
+"url": "https://www.travel.gr/en/best-of-en/best-brunch-spots-athens-2027/",
+"hours": [
+9,
+17
+],
+"closed": [
+1
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "paf",
+"name": "PAF",
+"type": "allday",
+"area": "Παγκράτι",
+"addr": "Εμπεδοκλέους 26, πλατεία Βαρνάβα",
+"price": 13,
+"dur": 60,
+"moods": [
+"chill",
+"food"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"desc": "Brunch στην πλατεία Βαρνάβα",
+"tip": "Avocado toast ή μανιτάρια με αυγά σε δίψητο κρουασάν.",
+"src": "travel.gr, 10/2026",
+"url": "https://www.travel.gr/en/best-of-en/best-brunch-spots-athens-2027/",
+"hours": [
+9,
+17
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "kobra",
+"name": "Kobra",
+"type": "allday",
+"area": "Εξάρχεια",
+"addr": "Ναυαρίνου 11",
+"price": 12,
+"dur": 60,
+"moods": [
+"chill",
+"food"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"desc": "Καφέ στα Εξάρχεια με dorayaki pancakes",
+"tip": "Croque madame και mandorlatte.",
+"src": "travel.gr, 10/2026",
+"url": "https://www.travel.gr/en/best-of-en/best-brunch-spots-athens-2027/",
+"hours": [
+9,
+18
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "joshua",
+"name": "Joshua Tree",
+"type": "allday",
+"area": "Μετς",
+"addr": "Αναπαύσεως 13",
+"price": 13,
+"dur": 60,
+"moods": [
+"chill",
+"food"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"desc": "Γειτονικό brunch στο Μετς",
+"tip": "Τα «Blame Canada» pancakes ή καγιανάς.",
+"src": "travel.gr, 10/2026",
+"url": "https://www.travel.gr/en/best-of-en/best-brunch-spots-athens-2027/",
+"hours": [
+9,
+17
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "spook",
+"name": "Spook",
+"type": "coffee",
+"area": "Πετράλωνα",
+"addr": "Δημοφώντος 10, Άνω Πετράλωνα",
+"price": 9,
+"dur": 45,
+"moods": [
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"desc": "Γειτονικό καφέ με μπολ γιαουρτιού και σάντουιτς",
+"tip": "Ανοίγει 8:00 τις καθημερινές, 9:00 το Σαββατοκύριακο.",
+"src": "travel.gr, 10/2026",
+"url": "https://www.travel.gr/en/best-of-en/best-brunch-spots-athens-2027/",
+"hours": [
+8,
+16
+],
+"byDay": {
+"0": [
+9,
+16
+],
+"6": [
+9,
+16
+]
+},
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "lalos",
+"name": "Lalos",
+"type": "coffee",
+"area": "Νέος Κόσμος",
+"addr": "Ευρυδάμαντος 19",
+"price": 10,
+"dur": 45,
+"moods": [
+"chill",
+"food"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"desc": "Σάντουιτς με προζύμι και egg sando",
+"tip": "Πάρε το pastrami σε προζύμι.",
+"src": "travel.gr, 10/2026",
+"url": "https://www.travel.gr/en/best-of-en/best-brunch-spots-athens-2027/",
+"hours": [
+8,
+16
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "diefchon",
+"name": "Διεύχον",
+"type": "bar",
+"area": "Μετς",
+"addr": "Αναπαύσεως 32",
+"price": 13,
+"dur": 90,
+"moods": [
+"social",
+"food"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"desc": "Κλασικά κοκτέιλ, σπάνια ελληνικά κρασιά και μεζέδες",
+"tip": "Margarita ή Bloody Mary με μπρουσκέτα ταραμά ή μύδια.",
+"src": "Insights Greece, 2/2026",
+"url": "https://insightsgreece.com/must-visit-new-bars-athens-2026/",
+"hours": [
+18,
+26
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "telion",
+"name": "Telion",
+"type": "bar",
+"area": "Κυψέλη",
+"addr": "Ιθάκης 40",
+"price": 12,
+"dur": 75,
+"moods": [
+"romantic",
+"social"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"desc": "Παλιό ζαχαροπλαστείο του ’60, σήμερα μπαρ με χαμηλό φως",
+"tip": "Martini πολύ κρύο ή Negroni με βερίκοκο.",
+"src": "Insights Greece, 2/2026",
+"url": "https://insightsgreece.com/must-visit-new-bars-athens-2026/",
+"hours": [
+19,
+26
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "tsimpouri",
+"name": "Tsimpouri",
+"type": "bar",
+"area": "Ιλίσια",
+"addr": "Μαιάνδρου 9",
+"price": 11,
+"dur": 90,
+"moods": [
+"social"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"desc": "Μπαρ γειτονιάς με DJs από Πέμπτη ως Κυριακή",
+"tip": "Ginger Pergamondo ή Sherry Mule.",
+"src": "Insights Greece, 2/2026",
+"url": "https://insightsgreece.com/must-visit-new-bars-athens-2026/",
+"hours": [
+19,
+27
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "barideal",
+"name": "Bar Ideal",
+"type": "bar",
+"area": "Εξάρχεια",
+"addr": "Κιάφας 8",
+"price": 12,
+"dur": 90,
+"moods": [
+"social",
+"culture"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"desc": "Listening bar με hi-fi ήχο και βινύλια από τζαζ ως ροκ",
+"tip": "Smoked Ruby με τεκίλα και ρόδι.",
+"src": "Insights Greece, 2/2026",
+"url": "https://insightsgreece.com/must-visit-new-bars-athens-2026/",
+"hours": [
+20,
+27
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "quinns",
+"name": "Quinn's",
+"type": "barday",
+"area": "Ιλίσια",
+"addr": "Μαιάνδρου 7",
+"price": 12,
+"dur": 75,
+"moods": [
+"chill",
+"social"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"desc": "Καφές τη μέρα, κλασικά κοκτέιλ με πειράγματα το βράδυ",
+"tip": "Dry Martini ή Venus in Furs.",
+"src": "Insights Greece, 2/2026",
+"url": "https://insightsgreece.com/must-visit-new-bars-athens-2026/",
+"hours": [
+10,
+26
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "argentina",
+"name": "Argentina the Social Club",
+"type": "barday",
+"area": "Αμπελόκηποι",
+"addr": "Πλατεία Αργεντινής Δημοκρατίας 16",
+"price": 13,
+"dur": 90,
+"moods": [
+"social",
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"desc": "Ρετρό χώρος: brunch τη μέρα, κρασί και τζαζ το βράδυ",
+"tip": "Το Dry Martini σερβίρεται από βρύση. Έχει και πίτσα μπαρ.",
+"src": "Insights Greece, 2/2026",
+"url": "https://insightsgreece.com/must-visit-new-bars-athens-2026/",
+"hours": [
+9,
+26
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "dr8",
+"name": "DR.8",
+"type": "bar",
+"area": "Σύνταγμα",
+"addr": "Δραγατσανίου 8",
+"price": 12,
+"dur": 90,
+"moods": [
+"social",
+"food"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"desc": "Δύο ορόφοι: κόκκινος με πίτσα και κοκτέιλ, μπλε πιο ήσυχος",
+"tip": "Πίτσα από ξυλόφουρνο και Paloma.",
+"src": "Insights Greece, 2/2026",
+"url": "https://insightsgreece.com/must-visit-new-bars-athens-2026/",
+"hours": [
+18,
+27
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "kanenas",
+"name": "Κανένας",
+"type": "bar",
+"area": "Αμπελόκηποι",
+"addr": "Λουίζης Ριανκούρ 19",
+"price": 10,
+"dur": 75,
+"moods": [
+"chill",
+"social"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"desc": "Μαροκινά πλακάκια, soul μουσική, για απογευματινό ποτό",
+"tip": "Aperol Spritz ή μπίρα σε ποτήρι.",
+"src": "Insights Greece, 2/2026",
+"url": "https://insightsgreece.com/must-visit-new-bars-athens-2026/",
+"hours": [
+17,
+26
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "focal",
+"name": "Focal",
+"type": "food",
+"area": "Σύνταγμα",
+"addr": "Ερμού 5, ταράτσα Electra Rhythm",
+"price": 50,
+"dur": 105,
+"moods": [
+"romantic",
+"food"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"book": true,
+"desc": "All-day ταράτσα με θέα Ακρόπολη και κουζίνα του Δημήτρη Σιώζου",
+"tip": "Ντοματοκεφτέδες με αφρό φέτας και γαλακτομπούρεκο με παγωτό κανέλα.",
+"src": "iefimerida, 12/2025",
+"url": "https://www.iefimerida.gr/poli/7-estiatoria-gia-deipno-sti-giortini-athina",
+"hours": [
+12,
+24
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "merceri",
+"name": "Merceri",
+"type": "food",
+"area": "Θησείο",
+"addr": "Ηρακλειδών 21",
+"price": 75,
+"dur": 150,
+"moods": [
+"romantic",
+"food"
+],
+"who": [
+"couple",
+"solo",
+"friends"
+],
+"book": true,
+"desc": "Μπιστρό με διάκριση Michelin και μενού επτά πιάτων",
+"tip": "Πήγαινε για το μενού degustation με ταίριασμα κρασιών.",
+"src": "iefimerida, 12/2025",
+"url": "https://www.iefimerida.gr/poli/7-estiatoria-gia-deipno-sti-giortini-athina",
+"hours": [
+19.5,
+24
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "belize",
+"name": "Belize",
+"type": "food",
+"area": "Μοναστηράκι",
+"addr": "Καρόρη 4",
+"price": 30,
+"dur": 90,
+"moods": [
+"food",
+"social"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"desc": "Πιάτα για μοίρασμα από τον Δημήτρη Αϊβαλιώτη",
+"tip": "Κροκέτες τραχανά, γιουβέτσι με μάγουλα και εκμέκ με μαστίχα.",
+"src": "iefimerida, 12/2025",
+"url": "https://www.iefimerida.gr/poli/7-estiatoria-gia-deipno-sti-giortini-athina",
+"hours": [
+13,
+24
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "smoku",
+"name": "Smoku",
+"type": "food",
+"area": "Σύνταγμα",
+"addr": "Θησέως 16",
+"price": 45,
+"dur": 105,
+"moods": [
+"adventure",
+"food",
+"social"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"desc": "Ιαπωνικό robata bar και izakaya με highballs και hip hop",
+"tip": "Wagyu στη ρομπάτα και ένα highball.",
+"src": "iefimerida, 12/2025",
+"url": "https://www.iefimerida.gr/poli/7-estiatoria-gia-deipno-sti-giortini-athina",
+"hours": [
+19,
+25
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "cinapos",
+"name": "Cinapos",
+"type": "food",
+"area": "Θησείο",
+"addr": "Ηρακλειδών 10",
+"price": 25,
+"dur": 90,
+"moods": [
+"food",
+"social"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"desc": "Μεζεδοπωλείο με μουσακά σε πήλινο",
+"tip": "Μουσακάς σε πήλινο, μελιτζανοσαλάτα και πολίτικοι ντολμάδες.",
+"src": "iefimerida, 12/2025",
+"url": "https://www.iefimerida.gr/poli/7-estiatoria-gia-deipno-sti-giortini-athina",
+"hours": [
+13,
+24
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "artisanal",
+"name": "Artisanal",
+"type": "food",
+"area": "Κηφισιά",
+"addr": "Ζηρίνη 2",
+"price": 55,
+"dur": 120,
+"moods": [
+"romantic",
+"food"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"book": true,
+"desc": "Comfort fine dining με κήπο στην Κηφισιά",
+"tip": "Αρνίσια σπάλα 12 ωρών ή ριζότο με κροκέτα ουράς.",
+"src": "iefimerida, 12/2025",
+"url": "https://www.iefimerida.gr/poli/7-estiatoria-gia-deipno-sti-giortini-athina",
+"hours": [
+13,
+24
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "koketa",
+"name": "Kokéta",
+"type": "music",
+"area": "Χαλάνδρι",
+"addr": "Λεωφόρος Κηφισίας 226",
+"price": 30,
+"dur": 120,
+"moods": [
+"social",
+"food"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"desc": "Μεζέδες και ζωντανή μουσική κάθε Τετάρτη",
+"tip": "Ο μουσακάς και η κροκέτα με ραγού. Τετάρτη βράδυ παίζει ο Τηλέμαχος Ζέης.",
+"src": "iefimerida, 12/2025",
+"url": "https://www.iefimerida.gr/poli/7-estiatoria-gia-deipno-sti-giortini-athina",
+"hours": [
+20.5,
+25
+],
+"closed": [
+0,
+1,
+2,
+4,
+5,
+6
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "archclub",
+"name": "Arch Club Live Stage",
+"type": "show",
+"area": "Ταύρος",
+"addr": "Κρήτης 1 και Πέτρου Ράλλη 29",
+"price": 20,
+"dur": 105,
+"moods": [
+"social"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"desc": "Σκηνή για stand-up στα αγγλικά με ξένους κωμικούς",
+"tip": "Οι παραστάσεις είναι σε συγκεκριμένες βραδιές. Δες το πρόγραμμα πριν πας.",
+"src": "Tickettailor, vrisko.gr, 2026",
+"url": "https://www.tickettailor.com/events/reecekidd/1977888",
+"hours": [
+19,
+24
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "burgerdisco",
+"name": "Burger Disco Club",
+"type": "bar",
+"area": "Σύνταγμα",
+"addr": "Νίκης 11",
+"price": 15,
+"dur": 120,
+"moods": [
+"social",
+"adventure"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"desc": "Burgers, disco και βραδιές καραόκε",
+"tip": "Οι βραδιές καραόκε δεν είναι κάθε μέρα. Δες το πρόγραμμα πριν πας.",
+"src": "Mood events, 2026",
+"url": "https://events.musicofourdesire.com/event/ep6h-karaoke-nights-live-athens-greece",
+"hours": [
+19,
+27
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "badtooth",
+"name": "Bad Tooth",
+"type": "bar",
+"area": "Ψυρρή",
+"addr": "Κακουργοδικείου 6",
+"price": 8,
+"dur": 90,
+"moods": [
+"social",
+"adventure"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"desc": "Underground punk μπαρ με το ετήσιο punk karaoke",
+"tip": "Μπίρα και punk. Το καραόκε γίνεται μία φορά τον χρόνο, οπότε μην το περιμένεις κάθε βράδυ.",
+"src": "Mood events, 2026",
+"url": "https://events.musicofourdesire.com/event/roqf-damaged-live-athens-greece",
+"hours": [
+21,
+28
+],
+"buzz": 1,
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true
+},
+{
+"id": "samba",
+"name": "Samba Coffee Roasters",
+"type": "coffee",
+"area": "Κολωνός",
+"addr": "Αποστολοπούλου 19",
+"price": 5,
+"dur": 45,
+"moods": [
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"desc": "Καφεκοπτείο με φυτικό φαγητό",
+"tip": "Ζήτα ένα single origin σε φίλτρο.",
+"src": "Athens Tourism, 12/2026",
+"url": "https://www.athenstourism.org/athens-food-guide/best-cafes-coffee-shops-athens-greece/",
+"hours": [
+8,
+19
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "mindcup",
+"name": "Mind the Cup",
+"type": "coffee",
+"area": "Κολωνάκι",
+"addr": "Τσακάλωφ 35",
+"price": 5,
+"dur": 40,
+"moods": [
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"desc": "Specialty καφέ με μεγάλη επιλογή φίλτρου",
+"tip": "Πάρε φίλτρο της ημέρας.",
+"src": "Athens Tourism, 12/2026",
+"url": "https://www.athenstourism.org/athens-food-guide/best-cafes-coffee-shops-athens-greece/",
+"hours": [
+8,
+19
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "floral",
+"name": "Floral Café",
+"type": "coffee",
+"area": "Εξάρχεια",
+"addr": "Θεμιστοκλέους 9",
+"price": 5,
+"dur": 60,
+"moods": [
+"chill",
+"social"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"desc": "Καφέ στα Εξάρχεια ανοιχτό ως τις 2 τα ξημερώματα",
+"tip": "Καλό για καφέ αργά το βράδυ, όταν όλα τα άλλα έχουν κλείσει.",
+"src": "Athens Tourism, 12/2026",
+"url": "https://www.athenstourism.org/athens-food-guide/best-cafes-coffee-shops-athens-greece/",
+"hours": [
+10,
+26
+],
+"hoursKnown": true,
+"priceKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "ouf",
+"name": "Ouf Microbakery",
+"type": "sweet",
+"area": "Κουκάκι",
+"addr": "Βεΐκου 27-29",
+"price": 6,
+"dur": 30,
+"moods": [
+"food",
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"desc": "Μικρός φούρνος με προζύμι και madeleines",
+"tip": "Κουρού τυρόπιτα και cinnamon roll με προζύμι.",
+"src": "travel.gr, 10/2026",
+"url": "https://www.travel.gr/en/food-and-drink-en/best-places-to-eat-in-koukaki-now-2026/",
+"hours": [
+8,
+16
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "django",
+"name": "Django",
+"type": "sweet",
+"area": "Κουκάκι",
+"addr": "Βεΐκου 15",
+"price": 5,
+"dur": 25,
+"moods": [
+"food",
+"romantic"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"desc": "Gelato και σορμπέ στη Βεΐκου",
+"tip": "Καπνιστό φουντούκι ή κρέμα καταλάνα.",
+"src": "travel.gr, 10/2026",
+"url": "https://www.travel.gr/en/food-and-drink-en/best-places-to-eat-in-koukaki-now-2026/",
+"hours": [
+12,
+24
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "hippyhippo",
+"name": "Hippy Hippo",
+"type": "allday",
+"area": "Κουκάκι",
+"addr": "Αναστασίου Ζίννη 37",
+"price": 14,
+"dur": 75,
+"moods": [
+"chill",
+"food"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"desc": "Brunch τη μέρα, μπαρ το βράδυ",
+"tip": "Yogi Bowl ή katsu sandwich.",
+"src": "travel.gr, 10/2026",
+"url": "https://www.travel.gr/en/food-and-drink-en/best-places-to-eat-in-koukaki-now-2026/",
+"hours": [
+9,
+24
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "blindspot",
+"name": "Blind Spot",
+"type": "coffee",
+"area": "Παγκράτι",
+"addr": "Αγίας Παρασκευής 29-31",
+"price": 10,
+"dur": 50,
+"moods": [
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"desc": "Καφές και brunch μαζί με κουρείο",
+"tip": "Cinnamon roll και αυγά σε ψωμί από ζέα.",
+"src": "travel.gr, 4/2025",
+"url": "https://www.travel.gr/en/food-and-drink-en/best-places-to-eat-in-athens-pangrati-now/",
+"hours": [
+8,
+17
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "esthio",
+"name": "Esthiō",
+"type": "food",
+"area": "Κουκάκι",
+"addr": "Δημητρακοπούλου 7",
+"price": 35,
+"dur": 105,
+"moods": [
+"food",
+"romantic"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"desc": "Μοντέρνα ελληνική και βαλκανική κουζίνα με εποχικό μενού",
+"tip": "Άσε τον σομελιέ να σου προτείνει ελληνικό κρασί.",
+"src": "travel.gr, 10/2026",
+"url": "https://www.travel.gr/en/food-and-drink-en/best-places-to-eat-in-koukaki-now-2026/",
+"hours": [
+19,
+24
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "gallina",
+"name": "Gallina",
+"type": "food",
+"area": "Κουκάκι",
+"addr": "Μάρκου Μπότσαρη 49",
+"price": 70,
+"dur": 135,
+"moods": [
+"romantic",
+"food"
+],
+"who": [
+"couple",
+"solo",
+"friends"
+],
+"book": true,
+"desc": "Κουζίνα με γαλλικές επιρροές και διάκριση Michelin",
+"tip": "Ωμές κόκκινες γαρίδες Κοιλάδας και ωριμασμένο κρέας.",
+"src": "travel.gr, 10/2026",
+"url": "https://www.travel.gr/en/food-and-drink-en/best-places-to-eat-in-koukaki-now-2026/",
+"hours": [
+19.5,
+24
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "caravaggio",
+"name": "Ristorante di Caravaggio",
+"type": "food",
+"area": "Κουκάκι",
+"addr": "Οδυσσέα Ανδρούτσου 32",
+"price": 35,
+"dur": 100,
+"moods": [
+"food",
+"romantic"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"desc": "Ιταλική κουζίνα με ιαπωνικές πινελιές",
+"tip": "Φοκάτσια με δεντρολίβανο και katsuobushi, και ζυμαρικά με shiitake.",
+"src": "travel.gr, 10/2026",
+"url": "https://www.travel.gr/en/food-and-drink-en/best-places-to-eat-in-koukaki-now-2026/",
+"hours": [
+19,
+24
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "dodeka",
+"name": "Δώδεκα Πιάτα",
+"type": "food",
+"area": "Κουκάκι",
+"addr": "Οδυσσέα Ανδρούτσου 36",
+"price": 18,
+"dur": 80,
+"moods": [
+"food",
+"social"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"desc": "Ταβέρνα με χειροποίητο γύρο και μουσακά",
+"tip": "Χοιρινός γύρος χειροποίητος και ντολμαδάκια.",
+"src": "travel.gr, 10/2026",
+"url": "https://www.travel.gr/en/food-and-drink-en/best-places-to-eat-in-koukaki-now-2026/",
+"hours": [
+12.5,
+24
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "manimani",
+"name": "Μάνη Μάνη",
+"type": "food",
+"area": "Μακρυγιάννη",
+"addr": "Φαλήρου 10",
+"price": 30,
+"dur": 95,
+"moods": [
+"food",
+"romantic"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"desc": "Κουζίνα της νότιας Πελοποννήσου",
+"tip": "Τσουχτή μακαρονάδα και μουσακάς με αφρό γραβιέρας.",
+"src": "travel.gr, 10/2026",
+"url": "https://www.travel.gr/en/food-and-drink-en/best-places-to-eat-in-koukaki-now-2026/",
+"hours": [
+13,
+24
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "thomas",
+"name": "Thomas 1971",
+"type": "food",
+"area": "Κουκάκι",
+"addr": "Δημητρακοπούλου 18-22",
+"price": 20,
+"dur": 85,
+"moods": [
+"food",
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"desc": "Σπιτικά μαγειρευτά σε ύφος ταβέρνας",
+"tip": "Μουσακάς, παστίτσιο και κρέατα στην κατσαρόλα.",
+"src": "travel.gr, 10/2026",
+"url": "https://www.travel.gr/en/food-and-drink-en/best-places-to-eat-in-koukaki-now-2026/",
+"hours": [
+12.5,
+23.5
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "voulkanizater",
+"name": "Voulkanizater",
+"type": "food",
+"area": "Κουκάκι",
+"addr": "Οδυσσέα Ανδρούτσου 17",
+"price": 28,
+"dur": 100,
+"moods": [
+"food",
+"social"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"desc": "Εστιατόριο-μπαρ σε παλιό βουλκανιζατέρ",
+"tip": "Χταπόδι με φασόλια Καστοριάς.",
+"src": "travel.gr, 10/2026",
+"url": "https://www.travel.gr/en/food-and-drink-en/best-places-to-eat-in-koukaki-now-2026/",
+"hours": [
+13,
+25
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "kuchisabishii",
+"name": "Kuchisabishii",
+"type": "food",
+"area": "Κουκάκι",
+"addr": "Φαλήρου 36",
+"price": 18,
+"dur": 70,
+"moods": [
+"food",
+"adventure"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"desc": "Ιαπωνικό street food με ramen και gyoza",
+"tip": "Miso udon carbonara και καλαμάκι με πετσούλα κοτόπουλου.",
+"src": "travel.gr, 10/2026",
+"url": "https://www.travel.gr/en/food-and-drink-en/best-places-to-eat-in-koukaki-now-2026/",
+"hours": [
+13,
+24
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "tuktuk",
+"name": "Tuk Tuk",
+"type": "food",
+"area": "Κουκάκι",
+"addr": "Βεΐκου 40",
+"price": 16,
+"dur": 60,
+"moods": [
+"food",
+"adventure"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"desc": "Ταϊλανδέζικο street food",
+"tip": "Pad thai και κόκκινο κάρι με πάπια.",
+"src": "travel.gr, 10/2026",
+"url": "https://www.travel.gr/en/food-and-drink-en/best-places-to-eat-in-koukaki-now-2026/",
+"hours": [
+13,
+24
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "vyrinis",
+"name": "Βυρίνης",
+"type": "food",
+"area": "Παγκράτι",
+"addr": "Αρχιμήδους 11",
+"price": 20,
+"dur": 90,
+"moods": [
+"food",
+"social"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"desc": "Ιστορική ταβέρνα με αυλή",
+"tip": "Γεμιστές πιπεριές και χοιρινό λεμονάτο.",
+"src": "travel.gr, 4/2025",
+"url": "https://www.travel.gr/en/food-and-drink-en/best-places-to-eat-in-athens-pangrati-now/",
+"hours": [
+13,
+24
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "mavrosgatos",
+"name": "Ο Μαύρος Γάτος",
+"type": "food",
+"area": "Παγκράτι",
+"addr": "Πολέμωνος 4",
+"price": 18,
+"dur": 85,
+"moods": [
+"food",
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"desc": "Κλασική ελληνική ταβέρνα",
+"tip": "Μαγειρευτά κατσαρόλας και σαλάτα εποχής.",
+"src": "travel.gr, 4/2025",
+"url": "https://www.travel.gr/en/food-and-drink-en/best-places-to-eat-in-athens-pangrati-now/",
+"hours": [
+13,
+24
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "katsourbos",
+"name": "Κατσούρμπος",
+"type": "food",
+"area": "Παγκράτι",
+"addr": "Αμύντα 2",
+"price": 25,
+"dur": 90,
+"moods": [
+"food",
+"social"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"desc": "Κρητική κουζίνα για παρέες",
+"tip": "Σαλιγκάρια, ντολμάδες και καλιτσούνια.",
+"src": "travel.gr, 4/2025",
+"url": "https://www.travel.gr/en/food-and-drink-en/best-places-to-eat-in-athens-pangrati-now/",
+"hours": [
+13,
+24
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "veganvandal",
+"name": "The Vegan Vandal",
+"type": "food",
+"area": "Παγκράτι",
+"addr": "Αμύντα 15",
+"price": 12,
+"dur": 50,
+"moods": [
+"food",
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends",
+"family"
+],
+"desc": "Vegan street food",
+"tip": "Burger με jackfruit ή σάντουιτς κουνουπίδι.",
+"src": "travel.gr, 4/2025",
+"url": "https://www.travel.gr/en/food-and-drink-en/best-places-to-eat-in-athens-pangrati-now/",
+"hours": [
+13,
+23
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "spondi",
+"name": "Spondi",
+"type": "food",
+"area": "Παγκράτι",
+"addr": "Πύρρωνος 5",
+"price": 120,
+"dur": 150,
+"moods": [
+"romantic",
+"food"
+],
+"who": [
+"couple",
+"solo"
+],
+"book": true,
+"desc": "Από τα πιο γνωστά fine dining της Αθήνας, σε αυλή",
+"tip": "Κλείσε από νωρίς και πήγαινε για το μενού γευσιγνωσίας.",
+"src": "travel.gr, 4/2025",
+"url": "https://www.travel.gr/en/food-and-drink-en/best-places-to-eat-in-athens-pangrati-now/",
+"hours": [
+19.5,
+24
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "upupa",
+"name": "Upupa Epops",
+"type": "bar",
+"area": "Πετράλωνα",
+"addr": "Αλκμήνης 7",
+"price": 12,
+"dur": 90,
+"moods": [
+"romantic",
+"social"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"desc": "Τρία κτίρια του ’30 γύρω από μια αυλή με γυάλινη στέγη",
+"tip": "Art Brut ή Amnesia. Τον χειμώνα έχει ζεστό κρασί.",
+"src": "travel.gr, 1/2026",
+"url": "https://www.travel.gr/en/best-of-en/best-cocktail-bars-in-athens-in-2026/",
+"hours": [
+19,
+27
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "jazzinjazz",
+"name": "Jazz in Jazz",
+"type": "bar",
+"area": "Κολωνάκι",
+"addr": "Δεινοκράτους 4, Δεξαμενή",
+"price": 13,
+"dur": 90,
+"moods": [
+"romantic",
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"desc": "Speakeasy με τζαζ από το 1978",
+"tip": "Ουίσκι ή ρούμι και ένα κλασικό κοκτέιλ.",
+"src": "travel.gr, 1/2026",
+"url": "https://www.travel.gr/en/best-of-en/best-cocktail-bars-in-athens-in-2026/",
+"hours": [
+21,
+28
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "sevenjokers",
+"name": "The Seven Jokers",
+"type": "bar",
+"area": "Σύνταγμα",
+"addr": "Βουλής 7",
+"price": 12,
+"dur": 75,
+"moods": [
+"social"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"desc": "Θεατρικό ντεκόρ και κόσμος ως αργά",
+"tip": "Bloody Mary.",
+"src": "travel.gr, 1/2026",
+"url": "https://www.travel.gr/en/best-of-en/best-cocktail-bars-in-athens-in-2026/",
+"hours": [
+19,
+28
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "tikibar",
+"name": "Tiki Bar",
+"type": "bar",
+"area": "Μακρυγιάννη",
+"addr": "Φαλήρου 15",
+"price": 11,
+"dur": 90,
+"moods": [
+"social",
+"adventure"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"desc": "Kitsch του ’80 και τροπικά κοκτέιλ",
+"tip": "Jamaican Sour ή Dominican Margarita.",
+"src": "travel.gr, 1/2026",
+"url": "https://www.travel.gr/en/best-of-en/best-cocktail-bars-in-athens-in-2026/",
+"hours": [
+20,
+28
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "santarosa",
+"name": "Santarosa",
+"type": "bar",
+"area": "Εξάρχεια",
+"addr": "Ασκληπιού 69",
+"price": 10,
+"dur": 90,
+"moods": [
+"social"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"desc": "Γοτθικό ύφος και η μεγαλύτερη μπάρα της πόλης",
+"tip": "Gin tonic ή Bloody Mary.",
+"src": "travel.gr, 1/2026",
+"url": "https://www.travel.gr/en/best-of-en/best-cocktail-bars-in-athens-in-2026/",
+"hours": [
+20,
+28
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "deka",
+"name": "Deka",
+"type": "barday",
+"area": "Κολωνάκι",
+"addr": "Πλουτάρχου",
+"price": 13,
+"dur": 75,
+"moods": [
+"social",
+"romantic"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"desc": "Δέκα κρασιά και δέκα κοκτέιλ",
+"tip": "Την Κυριακή συνήθως έχει DJ.",
+"src": "travel.gr, 1/2026",
+"url": "https://www.travel.gr/en/best-of-en/best-cocktail-bars-in-athens-in-2026/",
+"hours": [
+18,
+26
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "maggie",
+"name": "Maggie Kassidy",
+"type": "bar",
+"area": "Αμπελόκηποι",
+"addr": "Κοντά στην Πανόρμου",
+"price": 11,
+"dur": 75,
+"moods": [
+"social",
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"desc": "Κλασικά κοκτέιλ σε πεταλοειδή μπάρα",
+"tip": "Old Fashioned ή Daiquiri.",
+"src": "travel.gr, 1/2026",
+"url": "https://www.travel.gr/en/best-of-en/best-cocktail-bars-in-athens-in-2026/",
+"hours": [
+19,
+27
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "bobo",
+"name": "Bobo",
+"type": "barday",
+"area": "Κουκάκι",
+"addr": "Αναστασίου Ζίννη 36",
+"price": 11,
+"dur": 75,
+"moods": [
+"social",
+"romantic"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"desc": "Wine bar σε παλιό γκαράζ",
+"tip": "Ελληνικό κρασί σε ποτήρι με κάτι από το deli.",
+"src": "travel.gr, 10/2026",
+"url": "https://www.travel.gr/en/food-and-drink-en/best-places-to-eat-in-koukaki-now-2026/",
+"hours": [
+18,
+25
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "drupes",
+"name": "Drupes Spritzeria",
+"type": "barday",
+"area": "Κουκάκι",
+"addr": "Ζίτρου 20",
+"price": 11,
+"dur": 60,
+"moods": [
+"social",
+"chill"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"desc": "Deli και aperitivo με spritz",
+"tip": "Spritz με τυριά και αλλαντικά.",
+"src": "travel.gr, 10/2026",
+"url": "https://www.travel.gr/en/food-and-drink-en/best-places-to-eat-in-koukaki-now-2026/",
+"hours": [
+12,
+24
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "galaxy",
+"name": "Galaxy Bar",
+"type": "bar",
+"area": "Ιλίσια",
+"addr": "Βασιλίσσης Σοφίας 46, Hilton",
+"price": 16,
+"dur": 75,
+"moods": [
+"romantic",
+"social"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"desc": "Ουισκάδικο-ταράτσα από το 1972 με θέα όλη την πόλη",
+"tip": "Old Fashioned ή ξηρό Martini, με θέα τον Λυκαβηττό.",
+"src": "travel.gr, 1/2026",
+"url": "https://www.travel.gr/en/best-of-en/best-cocktail-bars-in-athens-in-2026/",
+"hours": [
+19,
+26
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "scape",
+"name": "S-Cape",
+"type": "night",
+"area": "Γκάζι",
+"addr": "Ιάκχου 32",
+"price": 12,
+"dur": 180,
+"moods": [
+"social",
+"adventure"
+],
+"who": [
+"solo",
+"couple",
+"friends"
+],
+"desc": "Το μεγαλύτερο gay κλαμπ στο Γκάζι, με τρεις πίστες και ταράτσα",
+"tip": "Ανοίγει μετά τα μεσάνυχτα, Τετάρτη ως Κυριακή. Την Τετάρτη έχει drag.",
+"src": "GayOut, 11/2026",
+"url": "https://www.gayout.com/ar/europe/greece/athens/bars?hood=Gazi",
+"hours": [
+24,
+30
+],
+"closed": [
+1,
+2
+],
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+},
+{
+"id": "mindtrap",
+"name": "Mind Trap Μοναστηράκι",
+"type": "play",
+"area": "Μοναστηράκι",
+"addr": "Μητροπόλεως 74",
+"price": 20,
+"dur": 75,
+"moods": [
+"adventure",
+"social"
+],
+"who": [
+"friends",
+"couple",
+"family"
+],
+"desc": "Escape rooms στο κέντρο, για παρέες",
+"tip": "Κλείσε δωμάτιο ανάλογα με το πόσοι είστε.",
+"src": "This is Athens",
+"url": "https://www.thisisathens.org/activities/mind-trap-monastiraki",
+"hours": [
+11,
+24
+],
+"book": true,
+"priceKnown": false,
+"hoursKnown": false,
+"indoor": true,
+"buzz": 2
+}
+]
